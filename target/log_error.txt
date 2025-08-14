@@ -1,0 +1,38 @@
+[20250814_125312] [ERROR] ❌ Error al iniciar la aplicación Google: No value present
+[20250814_131812] [ERROR] ❌ El archivo del reporte no fue encontrado: C:\Users\Usuario\Documents\rest-backend-master_base\rest-backend-master_base\target\extent-report\ExtentReport_2025_08_14__01_18_11.html
+[20250814_131932] [ERROR] ❌ El archivo del reporte no fue encontrado: C:\Users\Usuario\Documents\rest-backend-master_base\rest-backend-master_base\target\extent-report\ExtentReport_2025_08_14__01_19_32.html
+[20250814_132059] [ERROR] ❌ El archivo del reporte no fue encontrado: C:\Users\Usuario\Documents\rest-backend-master_base\rest-backend-master_base\target\extent-report\ExtentReport_2025_08_14__01_20_59.html
+[20250814_132343] [ERROR] ❌ El archivo del reporte no fue encontrado: C:\Users\Usuario\Documents\rest-backend-master_base\rest-backend-master_base\target\extent-report\ExtentReport_2025_08_14__01_23_43.html
+[20250814_132648] [ERROR] ❌ El archivo del reporte no fue encontrado: C:\Users\Usuario\Documents\rest-backend-master_base\rest-backend-master_base\target\extent-report\ExtentReport_2025_08_14__01_26_47.html
+[20250814_132822] [ERROR] ❌ El archivo del reporte no fue encontrado: C:\Users\Usuario\Documents\rest-backend-master_base\rest-backend-master_base\target\extent-report\ExtentReport_2025_08_14__01_28_21.html
+[20250814_132958] [ERROR] ❌ El archivo del reporte no fue encontrado: C:\Users\Usuario\Documents\rest-backend-master_base\rest-backend-master_base\target\extent-report\ExtentReport_2025_08_14__01_29_58.html
+[20250814_133127] [ERROR] ❌ El archivo del reporte no fue encontrado: C:\Users\Usuario\Documents\rest-backend-master_base\rest-backend-master_base\target\extent-report\ExtentReport_2025_08_14__01_31_27.html
+[20250814_133759] [ERROR] ❌ El archivo del reporte no fue encontrado: C:\Users\Usuario\Documents\rest-backend-master_base\rest-backend-master_base\target\extent-report\ExtentReport_2025_08_14__13_37_59.html
+[20250814_134018] [ERROR] ❌ El archivo del reporte no fue encontrado: C:\Users\Usuario\Documents\rest-backend-master_base\rest-backend-master_base\target\extent-report\ExtentReport_2025_08_14__13_40_18.html
+[20250814_134311] [ERROR] ❌ El archivo del reporte no fue encontrado: C:\Users\Usuario\Documents\rest-backend-master_base\rest-backend-master_base\target\extent-report\ExtentReport_2025_08_14__13_43_10.html
+[20250814_134412] [ERROR] ❌ Error al iniciar la aplicación Google: No value present
+[20250814_134412] [ERROR] ❌ Step fallido en escenario: Abrir Google
+[20250814_134450] [ERROR] ❌ Error al iniciar la aplicación Google: ❌ No se encontró la URL para la aplicación: Google
+[20250814_134450] [ERROR] ❌ Step fallido en escenario: Abrir Google
+[20250814_134849] [ERROR] ❌ Error al iniciar la aplicación Google: ❌ No se encontró la URL para la aplicación: Google en el entorno: UAT
+[20250814_134849] [ERROR] ❌ Step fallido en escenario: Abrir Google
+[20250814_134944] [ERROR] ❌ Error al iniciar la aplicación Google: No value present
+[20250814_134944] [ERROR] ❌ Step fallido en escenario: Abrir Google
+[20250814_134959] [ERROR] ❌ Error al iniciar la aplicación Google: No value present
+[20250814_134959] [ERROR] ❌ Step fallido en escenario: Abrir Google
+[20250814_145029] [ERROR] ❌ El archivo del reporte no fue encontrado: C:\Users\Usuario\Documents\rest-backend-master_base\rest-backend-master_base\target\extent-report\ExtentReport_2025_08_14__14_50_28.html
+[20250814_145349] [ERROR] ❌ Step fallido en escenario: WPP Liga Venta Normal Amex
+[20250814_145506] [ERROR] ❌ Step fallido en escenario: WPP Liga Venta Normal Amex
+[20250814_151654] [ERROR] ❌ Step fallido en escenario: WPP Liga Venta Normal Amex
+[20250814_154917] [ERROR] ❌ Step fallido en escenario: WPP Liga Venta Normal Amex
+[20250814_155218] [ERROR] ❌ Step fallido en escenario: WPP Liga Venta Normal Amex
+[20250814_155503] [ERROR] ❌ Step fallido en escenario: WPP Liga Venta Normal Amex
+[20250814_155607] [ERROR] ❌ Step fallido en escenario: WPP Liga Venta Normal Amex
+[20250814_160515] [ERROR] ❌ Respuesta no contiene status 200
+[20250814_160515] [ERROR] ❌ Step fallido en escenario: WPP Liga Venta Normal Amex
+[20250814_160602] [ERROR] ❌ Respuesta no contiene status 200
+[20250814_160602] [ERROR] ❌ Step fallido en escenario: WPP Liga Venta Normal Amex
+[20250814_164526] [ERROR] ❌ Respuesta no contiene status 200
+[20250814_164526] [ERROR] ❌ Step fallido en escenario: WPP Liga Venta Normal Amex
+[20250814_164937] [ERROR] ❌ Respuesta no contiene status 200
+[20250814_164937] [ERROR] ❌ Step fallido en escenario: WPP Liga Venta Normal Amex

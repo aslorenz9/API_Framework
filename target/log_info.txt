@@ -1,0 +1,402 @@
+[20250814_130808] [INFO] ✅ Ejecutando feature: C:\Users\Usuario\Documents\rest-backend-master_base\rest-backend-master_base\src\test\java\features\web_ui\navigation.feature
+[20250814_131811] [INFO] 📂 Carpeta de reportes creada: target/extent-report/
+[20250814_131811] [INFO] 📌 Logo copiado al folder de reportes
+[20250814_131811] [INFO] ✨ ExtentSparkReporter inicializado
+[20250814_131812] [INFO] ✅ ExtentReports listo para uso
+[20250814_131812] [INFO] 🛠️ ExtentReports inicializado en Hooks
+[20250814_131812] [INFO] 📢 ExtentReports generado y flushed
+[20250814_131932] [INFO] 📂 Carpeta de reportes creada: target/extent-report/
+[20250814_131932] [INFO] 📌 Logo copiado al folder de reportes
+[20250814_131932] [INFO] ✨ ExtentSparkReporter inicializado
+[20250814_131932] [INFO] ✅ ExtentReports listo para uso
+[20250814_131932] [INFO] 🛠️ ExtentReports inicializado en Hooks
+[20250814_131932] [INFO] 📢 ExtentReports generado y flushed
+[20250814_132059] [INFO] 📂 Carpeta de reportes creada: target/extent-report/
+[20250814_132059] [INFO] 📌 Logo copiado al folder de reportes
+[20250814_132059] [INFO] ✨ ExtentSparkReporter inicializado
+[20250814_132059] [INFO] ✅ ExtentReports listo para uso
+[20250814_132059] [INFO] 🛠️ ExtentReports inicializado en Hooks
+[20250814_132059] [INFO] 📢 ExtentReports generado y flushed
+[20250814_132343] [INFO] 📂 Carpeta de reportes creada: target/extent-report/
+[20250814_132343] [INFO] 📌 Logo copiado al folder de reportes
+[20250814_132343] [INFO] ✨ ExtentSparkReporter inicializado
+[20250814_132343] [INFO] ✅ ExtentReports listo para uso
+[20250814_132343] [INFO] 🛠️ ExtentReports inicializado en Hooks
+[20250814_132343] [INFO] 📢 ExtentReports generado y flushed
+[20250814_132647] [INFO] 📂 Carpeta de reportes creada: target/extent-report/
+[20250814_132647] [INFO] 📌 Logo copiado al folder de reportes
+[20250814_132647] [INFO] ✨ ExtentSparkReporter inicializado
+[20250814_132648] [INFO] ✅ ExtentReports listo para uso
+[20250814_132648] [INFO] 🛠️ ExtentReports inicializado en Hooks
+[20250814_132648] [INFO] 📢 ExtentReports generado y flushed
+[20250814_132821] [INFO] 📂 Carpeta de reportes creada: target/extent-report/
+[20250814_132821] [INFO] 📌 Logo copiado al folder de reportes
+[20250814_132821] [INFO] ✨ ExtentSparkReporter inicializado
+[20250814_132822] [INFO] ✅ ExtentReports listo para uso
+[20250814_132822] [INFO] 🛠️ ExtentReports inicializado en Hooks
+[20250814_132822] [INFO] 📢 ExtentReports generado y flushed
+[20250814_132958] [INFO] 📂 Carpeta de reportes creada: target/extent-report/
+[20250814_132958] [INFO] 📌 Logo copiado al folder de reportes
+[20250814_132958] [INFO] ✨ ExtentSparkReporter inicializado
+[20250814_132958] [INFO] ✅ ExtentReports listo para uso
+[20250814_132958] [INFO] 🛠️ ExtentReports inicializado en Hooks
+[20250814_132958] [INFO] 📢 ExtentReports generado y flushed
+[20250814_133127] [INFO] 📂 Carpeta de reportes creada: target/extent-report/
+[20250814_133127] [INFO] 📌 Logo copiado al folder de reportes
+[20250814_133127] [INFO] ✨ ExtentSparkReporter inicializado
+[20250814_133127] [INFO] ✅ ExtentReports listo para uso
+[20250814_133127] [INFO] 🛠️ ExtentReports inicializado en Hooks
+[20250814_133127] [INFO] 📢 ExtentReports generado y flushed
+[20250814_133759] [INFO] 📂 Carpeta de reportes creada: target/extent-report/
+[20250814_133759] [INFO] 📌 Logo copiado al folder de reportes
+[20250814_133759] [INFO] ✅ ExtentReports listo para uso
+[20250814_133759] [INFO] 🛠️ ExtentReports inicializado en Hooks
+[20250814_133759] [INFO] 📢 ExtentReports generado y flushed
+[20250814_134018] [INFO] 📂 Carpeta de reportes creada: target/extent-report/
+[20250814_134018] [INFO] 📌 Logo copiado al folder de reportes
+[20250814_134018] [INFO] ✅ ExtentReports listo para uso
+[20250814_134018] [INFO] 🛠️ ExtentReports inicializado en Hooks
+[20250814_134018] [INFO] 📢 ExtentReports generado y flushed
+[20250814_134310] [INFO] 📂 Carpeta de reportes creada: target/extent-report/
+[20250814_134310] [INFO] 📌 Logo copiado al folder de reportes
+[20250814_134311] [INFO] ✅ ExtentReports listo para uso
+[20250814_134311] [INFO] 🛠️ ExtentReports inicializado en Hooks
+[20250814_134311] [INFO] 📢 ExtentReports generado y flushed
+[20250814_134411] [INFO] 📂 Carpeta de reportes creada: target/extent-report/
+[20250814_134411] [INFO] 📌 Logo copiado al folder de reportes
+[20250814_134411] [INFO] ✅ ExtentReports listo para uso
+[20250814_134411] [INFO] 🛠️ ExtentReports inicializado en Hooks
+[20250814_134412] [INFO] 🚀 Iniciando escenario: Abrir Google
+[20250814_134412] [INFO] 🏁 Escenario finalizado
+[20250814_134412] [INFO] 📢 ExtentReports generado y flushed
+[20250814_134413] [INFO] 🌐 Reporte abierto automáticamente: C:\Users\Usuario\Documents\rest-backend-master_base\rest-backend-master_base\target\extent-report\ExtentReport_2025_08_14__13_44_11.html
+[20250814_134450] [INFO] 📂 Carpeta de reportes creada: target/extent-report/
+[20250814_134450] [INFO] 📌 Logo copiado al folder de reportes
+[20250814_134450] [INFO] ✅ ExtentReports listo para uso
+[20250814_134450] [INFO] 🛠️ ExtentReports inicializado en Hooks
+[20250814_134450] [INFO] 🚀 Iniciando escenario: Abrir Google
+[20250814_134450] [INFO] 🏁 Escenario finalizado
+[20250814_134451] [INFO] 📢 ExtentReports generado y flushed
+[20250814_134452] [INFO] 🌐 Reporte abierto automáticamente: C:\Users\Usuario\Documents\rest-backend-master_base\rest-backend-master_base\target\extent-report\ExtentReport_2025_08_14__13_44_50.html
+[20250814_134848] [INFO] 📂 Carpeta de reportes creada: target/extent-report/
+[20250814_134848] [INFO] 📌 Logo copiado al folder de reportes
+[20250814_134848] [INFO] ✅ ExtentReports listo para uso
+[20250814_134848] [INFO] 🛠️ ExtentReports inicializado en Hooks
+[20250814_134849] [INFO] 🚀 Iniciando escenario: Abrir Google
+[20250814_134849] [INFO] 🏁 Escenario finalizado
+[20250814_134849] [INFO] 📢 ExtentReports generado y flushed
+[20250814_134850] [INFO] 🌐 Reporte abierto automáticamente: C:\Users\Usuario\Documents\rest-backend-master_base\rest-backend-master_base\target\extent-report\ExtentReport_2025_08_14__13_48_48.html
+[20250814_134943] [INFO] 📂 Carpeta de reportes creada: target/extent-report/
+[20250814_134944] [INFO] 📌 Logo copiado al folder de reportes
+[20250814_134944] [INFO] ✅ ExtentReports listo para uso
+[20250814_134944] [INFO] 🛠️ ExtentReports inicializado en Hooks
+[20250814_134944] [INFO] 🚀 Iniciando escenario: Abrir Google
+[20250814_134944] [INFO] 🏁 Escenario finalizado
+[20250814_134945] [INFO] 📢 ExtentReports generado y flushed
+[20250814_134946] [INFO] 🌐 Reporte abierto automáticamente: C:\Users\Usuario\Documents\rest-backend-master_base\rest-backend-master_base\target\extent-report\ExtentReport_2025_08_14__13_49_44.html
+[20250814_134958] [INFO] 📂 Carpeta de reportes creada: target/extent-report/
+[20250814_134958] [INFO] 📌 Logo copiado al folder de reportes
+[20250814_134959] [INFO] ✅ ExtentReports listo para uso
+[20250814_134959] [INFO] 🛠️ ExtentReports inicializado en Hooks
+[20250814_134959] [INFO] 🚀 Iniciando escenario: Abrir Google
+[20250814_134959] [INFO] 🏁 Escenario finalizado
+[20250814_135000] [INFO] 📢 ExtentReports generado y flushed
+[20250814_135000] [INFO] 🌐 Reporte abierto automáticamente: C:\Users\Usuario\Documents\rest-backend-master_base\rest-backend-master_base\target\extent-report\ExtentReport_2025_08_14__13_49_58.html
+[20250814_135515] [INFO] 📂 Carpeta de reportes creada: target/extent-report/
+[20250814_135515] [INFO] 📌 Logo copiado al folder de reportes
+[20250814_135516] [INFO] ✅ ExtentReports listo para uso
+[20250814_135516] [INFO] 🛠️ ExtentReports inicializado en Hooks
+[20250814_135516] [INFO] 🚀 Iniciando escenario: Abrir Google
+[20250814_135519] [INFO] 🌐 Navegando a la aplicación Google: https://www.google.com
+[20250814_135519] [INFO] ✅ Step pasado en escenario: Abrir Google
+[20250814_135519] [INFO] 🏁 Escenario finalizado
+[20250814_135520] [INFO] 📢 ExtentReports generado y flushed
+[20250814_135521] [INFO] 🌐 Reporte abierto automáticamente: C:\Users\Usuario\Documents\rest-backend-master_base\rest-backend-master_base\target\extent-report\ExtentReport_2025_08_14__13_55_15.html
+[20250814_140837] [INFO] 📂 Carpeta de reportes creada: target/extent-report/
+[20250814_140837] [INFO] 📌 Logo copiado al folder de reportes
+[20250814_140837] [INFO] ✅ ExtentReports listo para uso
+[20250814_140837] [INFO] 🛠️ ExtentReports inicializado en Hooks
+[20250814_140837] [INFO] 🚀 Iniciando escenario: Enviar XML cifrado exitosamente y obtener respuesta válida
+[20250814_140837] [INFO] ✅ Step pasado en escenario: Enviar XML cifrado exitosamente y obtener respuesta válida
+[20250814_140837] [INFO] ✅ Step pasado en escenario: Enviar XML cifrado exitosamente y obtener respuesta válida
+[20250814_140842] [INFO] ✅ Step pasado en escenario: Enviar XML cifrado exitosamente y obtener respuesta válida
+[20250814_140842] [INFO] ✅ Step pasado en escenario: Enviar XML cifrado exitosamente y obtener respuesta válida
+[20250814_140842] [INFO] 🏁 Escenario finalizado
+[20250814_140843] [INFO] 📢 ExtentReports generado y flushed
+[20250814_140844] [INFO] 🌐 Reporte abierto automáticamente: C:\Users\Usuario\Documents\rest-backend-master_base\rest-backend-master_base\target\extent-report\ExtentReport_2025_08_14__14_08_37.html
+[20250814_142220] [INFO] 📂 Carpeta de reportes creada: target/extent-report/
+[20250814_142220] [INFO] 📌 Logo copiado al folder de reportes
+[20250814_142220] [INFO] ✅ ExtentReports listo para uso
+[20250814_142220] [INFO] 🛠️ ExtentReports inicializado en Hooks
+[20250814_142221] [INFO] 🚀 Iniciando escenario: Enviar XML cifrado exitosamente y obtener respuesta válida
+[20250814_142221] [INFO] ✅ Step pasado en escenario: Enviar XML cifrado exitosamente y obtener respuesta válida
+[20250814_142221] [INFO] ✅ Step pasado en escenario: Enviar XML cifrado exitosamente y obtener respuesta válida
+[20250814_142226] [INFO] ✅ Step pasado en escenario: Enviar XML cifrado exitosamente y obtener respuesta válida
+[20250814_142226] [INFO] ✅ Step pasado en escenario: Enviar XML cifrado exitosamente y obtener respuesta válida
+[20250814_142226] [INFO] 🏁 Escenario finalizado
+[20250814_142226] [INFO] 📢 ExtentReports generado y flushed
+[20250814_142227] [INFO] 🌐 Reporte abierto automáticamente: C:\Users\Usuario\Documents\rest-backend-master_base\rest-backend-master_base\target\extent-report\ExtentReport_2025_08_14__14_22_20.html
+[20250814_145028] [INFO] 📂 Carpeta de reportes creada: target/extent-report/
+[20250814_145028] [INFO] 📌 Logo copiado al folder de reportes
+[20250814_145029] [INFO] ✅ ExtentReports listo para uso
+[20250814_145029] [INFO] 🛠️ ExtentReports inicializado en Hooks
+[20250814_145029] [INFO] 📢 ExtentReports generado y flushed
+[20250814_145348] [INFO] 📂 Carpeta de reportes creada: target/extent-report/
+[20250814_145348] [INFO] 📌 Logo copiado al folder de reportes
+[20250814_145348] [INFO] ✅ ExtentReports listo para uso
+[20250814_145348] [INFO] 🛠️ ExtentReports inicializado en Hooks
+[20250814_145348] [INFO] 🚀 Iniciando escenario: WPP Liga Venta Normal Amex
+[20250814_145348] [INFO] ✅ Step pasado en escenario: WPP Liga Venta Normal Amex
+[20250814_145348] [INFO] ✅ Step pasado en escenario: WPP Liga Venta Normal Amex
+[20250814_145349] [INFO] ✅ Step pasado en escenario: WPP Liga Venta Normal Amex
+[20250814_145349] [INFO] 🏁 Escenario finalizado
+[20250814_145350] [INFO] 📢 ExtentReports generado y flushed
+[20250814_145350] [INFO] 🌐 Reporte abierto automáticamente: C:\Users\Usuario\Documents\rest-backend-master_base\rest-backend-master_base\target\extent-report\ExtentReport_2025_08_14__14_53_48.html
+[20250814_145505] [INFO] 📂 Carpeta de reportes creada: target/extent-report/
+[20250814_145505] [INFO] 📌 Logo copiado al folder de reportes
+[20250814_145505] [INFO] ✅ ExtentReports listo para uso
+[20250814_145505] [INFO] 🛠️ ExtentReports inicializado en Hooks
+[20250814_145505] [INFO] 🚀 Iniciando escenario: WPP Liga Venta Normal Amex
+[20250814_145505] [INFO] ✅ Step pasado en escenario: WPP Liga Venta Normal Amex
+[20250814_145505] [INFO] ✅ Step pasado en escenario: WPP Liga Venta Normal Amex
+[20250814_145506] [INFO] ✅ Step pasado en escenario: WPP Liga Venta Normal Amex
+[20250814_145506] [INFO] 🏁 Escenario finalizado
+[20250814_145507] [INFO] 📢 ExtentReports generado y flushed
+[20250814_145507] [INFO] 🌐 Reporte abierto automáticamente: C:\Users\Usuario\Documents\rest-backend-master_base\rest-backend-master_base\target\extent-report\ExtentReport_2025_08_14__14_55_05.html
+[20250814_151652] [INFO] 📂 Carpeta de reportes creada: target/extent-report/
+[20250814_151652] [INFO] 📌 Logo copiado al folder de reportes
+[20250814_151652] [INFO] ✅ ExtentReports listo para uso
+[20250814_151652] [INFO] 🛠️ ExtentReports inicializado en Hooks
+[20250814_151653] [INFO] 🚀 Iniciando escenario: WPP Liga Venta Normal Amex
+[20250814_151653] [INFO] ✅ Step pasado en escenario: WPP Liga Venta Normal Amex
+[20250814_151653] [INFO] ✅ Step pasado en escenario: WPP Liga Venta Normal Amex
+[20250814_151654] [INFO] ✅ Step pasado en escenario: WPP Liga Venta Normal Amex
+[20250814_151654] [INFO] 🏁 Escenario finalizado
+[20250814_151654] [INFO] 📢 ExtentReports generado y flushed
+[20250814_151655] [INFO] 🌐 Reporte abierto automáticamente: C:\Users\Usuario\Documents\rest-backend-master_base\rest-backend-master_base\target\extent-report\ExtentReport_2025_08_14__15_16_52.html
+[20250814_154916] [INFO] 📂 Carpeta de reportes creada: target/extent-report/
+[20250814_154916] [INFO] 📌 Logo copiado al folder de reportes
+[20250814_154917] [INFO] ✅ ExtentReports listo para uso
+[20250814_154917] [INFO] 🛠️ ExtentReports inicializado en Hooks
+[20250814_154917] [INFO] 🚀 Iniciando escenario: WPP Liga Venta Normal Amex
+[20250814_154917] [INFO] 📝 XML Claro generado:
+<P>
+  <business>
+    <id_company>209A      </id_company>
+    <id_branch>10</id_branch>
+    <user>209AWPWP0</user>
+    <pwd>TEMPORAL90</pwd>
+  </business>
+  <url>
+    <reference>test001      </reference>
+    <amount>200</amount>
+    <moneda>MXN   </moneda>
+    <canal>W</canal>
+    <fh_vigencia>10/08/2025</fh_vigencia>
+    <mail_cliente>a@a.com                   </mail_cliente>
+    <datos_adicionales>
+      <data display="false" id="1">
+        <label>PRINCIPAL</label>
+        <value>5543234321</value>
+      </data>
+    </datos_adicionales>
+  </url>
+</P>
+[20250814_154917] [INFO] 🔑 Clave AES obtenida del CSV: N/A
+[20250814_154917] [INFO] ✅ Step pasado en escenario: WPP Liga Venta Normal Amex
+[20250814_154917] [INFO] 🏁 Escenario finalizado
+[20250814_154918] [INFO] 📢 ExtentReports generado y flushed
+[20250814_154918] [INFO] 🌐 Reporte abierto automáticamente: C:\Users\Usuario\Documents\rest-backend-master_base\rest-backend-master_base\target\extent-report\ExtentReport_2025_08_14__15_49_16.html
+[20250814_155217] [INFO] 📂 Carpeta de reportes creada: target/extent-report/
+[20250814_155217] [INFO] 📌 Logo copiado al folder de reportes
+[20250814_155218] [INFO] ✅ ExtentReports listo para uso
+[20250814_155218] [INFO] 🛠️ ExtentReports inicializado en Hooks
+[20250814_155218] [INFO] 🚀 Iniciando escenario: WPP Liga Venta Normal Amex
+[20250814_155218] [INFO] ✅ Step pasado en escenario: WPP Liga Venta Normal Amex
+[20250814_155218] [INFO] 🏁 Escenario finalizado
+[20250814_155219] [INFO] 📢 ExtentReports generado y flushed
+[20250814_155219] [INFO] 🌐 Reporte abierto automáticamente: C:\Users\Usuario\Documents\rest-backend-master_base\rest-backend-master_base\target\extent-report\ExtentReport_2025_08_14__15_52_17.html
+[20250814_155502] [INFO] 📂 Carpeta de reportes creada: target/extent-report/
+[20250814_155502] [INFO] 📌 Logo copiado al folder de reportes
+[20250814_155503] [INFO] ✅ ExtentReports listo para uso
+[20250814_155503] [INFO] 🛠️ ExtentReports inicializado en Hooks
+[20250814_155503] [INFO] 🚀 Iniciando escenario: WPP Liga Venta Normal Amex
+[20250814_155503] [INFO] 🏁 Escenario finalizado
+[20250814_155504] [INFO] 📢 ExtentReports generado y flushed
+[20250814_155504] [INFO] 🌐 Reporte abierto automáticamente: C:\Users\Usuario\Documents\rest-backend-master_base\rest-backend-master_base\target\extent-report\ExtentReport_2025_08_14__15_55_02.html
+[20250814_155606] [INFO] 📂 Carpeta de reportes creada: target/extent-report/
+[20250814_155606] [INFO] 📌 Logo copiado al folder de reportes
+[20250814_155607] [INFO] ✅ ExtentReports listo para uso
+[20250814_155607] [INFO] 🛠️ ExtentReports inicializado en Hooks
+[20250814_155607] [INFO] 🚀 Iniciando escenario: WPP Liga Venta Normal Amex
+[20250814_155607] [INFO] 🏁 Escenario finalizado
+[20250814_155608] [INFO] 📢 ExtentReports generado y flushed
+[20250814_155608] [INFO] 🌐 Reporte abierto automáticamente: C:\Users\Usuario\Documents\rest-backend-master_base\rest-backend-master_base\target\extent-report\ExtentReport_2025_08_14__15_56_06.html
+[20250814_160513] [INFO] 📂 Carpeta de reportes creada: target/extent-report/
+[20250814_160513] [INFO] 📌 Logo copiado al folder de reportes
+[20250814_160513] [INFO] ✅ ExtentReports listo para uso
+[20250814_160513] [INFO] 🛠️ ExtentReports inicializado en Hooks
+[20250814_160514] [INFO] 🚀 Iniciando escenario: WPP Liga Venta Normal Amex
+[20250814_160514] [INFO] 📝 XML Claro:
+<P>
+  <business>
+    <id_company>209A</id_company>
+    <id_branch>10</id_branch>
+    <user>209AWPWP0</user>
+    <pwd>TEMPORAL90</pwd>
+  </business>
+  <url>
+    <reference>test001</reference>
+    <amount>200</amount>
+    <moneda>MXN</moneda>
+    <canal>W</canal>
+    <fh_vigencia>10/08/2025</fh_vigencia>
+    <mail_cliente>a@a.com</mail_cliente>
+    <datos_adicionales>
+      <data display="false" id="1">
+        <label>PRINCIPAL</label>
+        <value>5543234321</value>
+      </data>
+    </datos_adicionales>
+  </url>
+</P>
+[20250814_160514] [INFO] ✅ Step pasado en escenario: WPP Liga Venta Normal Amex
+[20250814_160514] [INFO] 📦 XML Cifrado:
+Psxl9/eM6ugBRa2bGUNzHaffjAPxhHoLTxRITlf7JMIk1GpnNsyUzj3t4a7I29fmHdfgNrFHHy5O++QeNL8EhlSUNZBQBflrmoolj558TBw9dRpwHTZhNZmZCAiXMgZx8Gr+LSxRrgwMrgyc5Y6uDJFdPsGy+ny/15Pa0nbsdGXR8IRxQw0/BrjBhtYsQQEhVPAORO3UBDzOVv4PnoSJX3UB+lS/RxY5K/8kznmhFhw9slEWKQmNq/xio2SRM5x5Y070setWX3H1gbK0Y2Qm/ILlOFchTNaXpfTF3eml0Q3wTbwbY9z1rbnt8bCCqWLcXuZH1mGca698q5agQ/jQzWrRT0WSFlb/QypVbvhLmMyxJpsIVJA9u729RX3HOzTfS3Ltyg0CMi1v9t8UdXVwPVICV0+OoJ1meB8G9GP18j8rrvoPEKoq+ygYxoTFBmkXY35cX7VENxu2lowZvlWO9zj0eu22Es+dp9OoM4h33EbMJnjBAaAeXT+hUDBWXF3CCpFVvD17fRaZHsAt27O1STcriEuc6EC3gJT3/4BZ7OWMR/9mvN0IpOsKP1WVvR6EeJ0N3Pmczn3bDqiZba00tfw2BCVY4A6KXQz/7ZUkPVaJZrrd3aLUAI6hcdIMwabEvjRiBj9BQ6RRxOh5DEw4dEBQ8rqKhxAulrDSwIiolIUGBZvzjqgfxRNBlBbZeRoKhMhWdviQ/A2lU/+Ftq3ZyQ==
+[20250814_160514] [INFO] ✅ Step pasado en escenario: WPP Liga Venta Normal Amex
+[20250814_160515] [INFO] 📤 XML Enviado:
+Psxl9/eM6ugBRa2bGUNzHaffjAPxhHoLTxRITlf7JMIk1GpnNsyUzj3t4a7I29fmHdfgNrFHHy5O++QeNL8EhlSUNZBQBflrmoolj558TBw9dRpwHTZhNZmZCAiXMgZx8Gr+LSxRrgwMrgyc5Y6uDJFdPsGy+ny/15Pa0nbsdGXR8IRxQw0/BrjBhtYsQQEhVPAORO3UBDzOVv4PnoSJX3UB+lS/RxY5K/8kznmhFhw9slEWKQmNq/xio2SRM5x5Y070setWX3H1gbK0Y2Qm/ILlOFchTNaXpfTF3eml0Q3wTbwbY9z1rbnt8bCCqWLcXuZH1mGca698q5agQ/jQzWrRT0WSFlb/QypVbvhLmMyxJpsIVJA9u729RX3HOzTfS3Ltyg0CMi1v9t8UdXVwPVICV0+OoJ1meB8G9GP18j8rrvoPEKoq+ygYxoTFBmkXY35cX7VENxu2lowZvlWO9zj0eu22Es+dp9OoM4h33EbMJnjBAaAeXT+hUDBWXF3CCpFVvD17fRaZHsAt27O1STcriEuc6EC3gJT3/4BZ7OWMR/9mvN0IpOsKP1WVvR6EeJ0N3Pmczn3bDqiZba00tfw2BCVY4A6KXQz/7ZUkPVaJZrrd3aLUAI6hcdIMwabEvjRiBj9BQ6RRxOh5DEw4dEBQ8rqKhxAulrDSwIiolIUGBZvzjqgfxRNBlBbZeRoKhMhWdviQ/A2lU/+Ftq3ZyQ==
+[20250814_160515] [INFO] ✅ Respuesta del servicio:
+l7h3ej7qgKp/56T9HpsGBaRHQZgy9qBRmpQJ92YwdItdGcySGXSCQMmNzQHN989WNxONGGtyHQLq3AuDLBgTdvPV6IUbLXQsEvlp2MprxJSk/6BBlbT6NgDxCBrbQlEXdIrmp/t/EZYrYMgzKDOJWjbeQp6NGxCJPns1OxRPWuoqOQ13ETmjiV3cWBgba3e8
+[20250814_160515] [INFO] ✅ Step pasado en escenario: WPP Liga Venta Normal Amex
+[20250814_160515] [INFO] 🔓 Respuesta Descifrada:
+<P_RESPONSE><cd_response>error</cd_response><nb_response>La peticion es invalidas </nb_response><nb_url></nb_url></P_RESPONSE>
+[20250814_160515] [INFO] 🏁 Escenario finalizado
+[20250814_160515] [INFO] 📢 ExtentReports generado y flushed
+[20250814_160516] [INFO] 🌐 Reporte abierto automáticamente: C:\Users\Usuario\Documents\rest-backend-master_base\rest-backend-master_base\target\extent-report\ExtentReport_2025_08_14__16_05_13.html
+[20250814_160600] [INFO] 📂 Carpeta de reportes creada: target/extent-report/
+[20250814_160600] [INFO] 📌 Logo copiado al folder de reportes
+[20250814_160601] [INFO] ✅ ExtentReports listo para uso
+[20250814_160601] [INFO] 🛠️ ExtentReports inicializado en Hooks
+[20250814_160601] [INFO] 🚀 Iniciando escenario: WPP Liga Venta Normal Amex
+[20250814_160601] [INFO] 📝 XML Claro:
+<P>
+  <business>
+    <id_company>209A</id_company>
+    <id_branch>10</id_branch>
+    <user>209AWPWP0</user>
+    <pwd>TEMPORAL90</pwd>
+  </business>
+  <url>
+    <reference>test001</reference>
+    <amount>200</amount>
+    <moneda>MXN</moneda>
+    <canal>W</canal>
+    <fh_vigencia>10/08/2025</fh_vigencia>
+    <mail_cliente>a@a.com</mail_cliente>
+    <datos_adicionales>
+      <data display="false" id="1">
+        <label>PRINCIPAL</label>
+        <value>5543234321</value>
+      </data>
+    </datos_adicionales>
+  </url>
+</P>
+[20250814_160601] [INFO] ✅ Step pasado en escenario: WPP Liga Venta Normal Amex
+[20250814_160601] [INFO] 📦 XML Cifrado:
+Z0p/jetY1fTXEDt5BwoCa77lHHtwOzs1lIeGANeQX/1Ev6pIi5RBB1+lrFqGGAyPpDmNHS9jO6goY18uflHStWoOsEWubvMIss4ygx2EcPwizdrwX2udxDZcG5VDS+Lt4FGcvF2rI5yJK0X24IBSGoYw1psxSnbfHynX9KcBxM7mlYUaSN3uFiYdfaGvLyCr7EPyogcqDTbXDH3JKHcKvyxEz4tSI+WNuZ+tvHxVhhBNp+vd3FKZp3XRJcHasqTWXs5T3tOA5exPHsLFeLNRSdwxsFytXV1c3i9u8esZH3CwhLQc89RWERTPWD716dHPLPbyVPu6PiqDlI2C4wnVwFsWLEH1BJw50LXQzkgo6+h7Cmn9EFx2jR80/uX92Ga+Ro6eCqAQ/D7XQJcv3Rvbe2tGq2SlouzeroDP6HaQt0uacOo8DbyH33BxQTc7O0OVZifVNgJ0hBvU6I58nkVreebyJZFITityG9hrc+sYQ8sQwOyy+0cBceDJHZBCzE5Ym8WTZ5/5VUr8L7VJdhd6GKDHnUSoVXUzR0TE/o9jLoZbpPR0OqrNsImo86d7wLgdatF3dLgDGa1Sjynl8tJYInWSXSdY6UhbYacU+lbC8Vw5FDRchYPbpFqHdBWvxxZ+bU+GGQ+/tTaodpxuEPjdWKClNLfp7bQZu0Zabv4XGuVcogcL4sh1zZAN7o8dRW9jMUVTBDodewvopXFgc4/x3A==
+[20250814_160601] [INFO] ✅ Step pasado en escenario: WPP Liga Venta Normal Amex
+[20250814_160602] [INFO] 📤 XML Enviado:
+Z0p/jetY1fTXEDt5BwoCa77lHHtwOzs1lIeGANeQX/1Ev6pIi5RBB1+lrFqGGAyPpDmNHS9jO6goY18uflHStWoOsEWubvMIss4ygx2EcPwizdrwX2udxDZcG5VDS+Lt4FGcvF2rI5yJK0X24IBSGoYw1psxSnbfHynX9KcBxM7mlYUaSN3uFiYdfaGvLyCr7EPyogcqDTbXDH3JKHcKvyxEz4tSI+WNuZ+tvHxVhhBNp+vd3FKZp3XRJcHasqTWXs5T3tOA5exPHsLFeLNRSdwxsFytXV1c3i9u8esZH3CwhLQc89RWERTPWD716dHPLPbyVPu6PiqDlI2C4wnVwFsWLEH1BJw50LXQzkgo6+h7Cmn9EFx2jR80/uX92Ga+Ro6eCqAQ/D7XQJcv3Rvbe2tGq2SlouzeroDP6HaQt0uacOo8DbyH33BxQTc7O0OVZifVNgJ0hBvU6I58nkVreebyJZFITityG9hrc+sYQ8sQwOyy+0cBceDJHZBCzE5Ym8WTZ5/5VUr8L7VJdhd6GKDHnUSoVXUzR0TE/o9jLoZbpPR0OqrNsImo86d7wLgdatF3dLgDGa1Sjynl8tJYInWSXSdY6UhbYacU+lbC8Vw5FDRchYPbpFqHdBWvxxZ+bU+GGQ+/tTaodpxuEPjdWKClNLfp7bQZu0Zabv4XGuVcogcL4sh1zZAN7o8dRW9jMUVTBDodewvopXFgc4/x3A==
+[20250814_160602] [INFO] ✅ Respuesta del servicio:
+ELCoLWLjvwGkmm+BFTM8EpwShi5lfE49l4cCztNVi+GKJrKzjC5j76X7Y94YCmRIbtpJwjryTA9nGJ94QZ8mfXvnSXY1x2/e81vx4bDQQlWvB1tASub702F7kyCVRWO4RuXeeL7zo5Dv10kowa/wJwNjJVQoUYTP9uwm9PKT9rNi4X37jnqlZSASVBTbG2nP
+[20250814_160602] [INFO] ✅ Step pasado en escenario: WPP Liga Venta Normal Amex
+[20250814_160602] [INFO] 🔓 Respuesta Descifrada:
+<P_RESPONSE><cd_response>error</cd_response><nb_response>La peticion es invalidas </nb_response><nb_url></nb_url></P_RESPONSE>
+[20250814_160602] [INFO] 🏁 Escenario finalizado
+[20250814_160603] [INFO] 📢 ExtentReports generado y flushed
+[20250814_160603] [INFO] 🌐 Reporte abierto automáticamente: C:\Users\Usuario\Documents\rest-backend-master_base\rest-backend-master_base\target\extent-report\ExtentReport_2025_08_14__16_06_00.html
+[20250814_164525] [INFO] 📂 Carpeta de reportes creada: target/extent-report/
+[20250814_164525] [INFO] 📌 Logo copiado al folder de reportes
+[20250814_164525] [INFO] ✅ ExtentReports listo para uso
+[20250814_164525] [INFO] 🛠️ ExtentReports inicializado en Hooks
+[20250814_164525] [INFO] 🚀 Iniciando escenario: WPP Liga Venta Normal Amex
+[20250814_164525] [INFO] 📝 XML Claro:
+<P>
+  <business>
+    <id_company>209A</id_company>
+    <id_branch>10</id_branch>
+    <user>209AWPWP0</user>
+    <pwd>TEMPORAL90</pwd>
+  </business>
+  <url>
+    <reference>test001</reference>
+    <amount>200</amount>
+    <moneda>MXN</moneda>
+    <canal>W</canal>
+    <fh_vigencia>10/08/2025</fh_vigencia>
+    <mail_cliente>a@a.com</mail_cliente>
+    <datos_adicionales>
+      <data display="false" id="1">
+        <label>PRINCIPAL</label>
+        <value>5543234321</value>
+      </data>
+    </datos_adicionales>
+  </url>
+</P>
+[20250814_164525] [INFO] ✅ Step pasado en escenario: WPP Liga Venta Normal Amex
+[20250814_164525] [INFO] 📦 XML Cifrado:
+uzgkgtR0JX0rAVgpl5QjByG9PO8Xm9s6nyHRP7OfAh3Z2yWz8+yCEMgdhUnRTnq2XVV9t6xexn5T9s6QkQ3hvjanyEVyd1KRRZP2w8BdIn7Xv0yHckHIkabRYD9pqkFS9Vc2BnXgy8yzqHWeTz8QAqFHWLz5x8W5ppccqxm5g/XYnS2hU8/BM/3ZcjgY163PVEjFAg8NnEKFpqNIdbIxXJIZBdp4cI52oQkR+HoWwb9MDzacgICOJH2SCLs3Adkg3vLDGiFdfhHwr8Lkyy18MODgsPa/GlGJyVCdp7tSWeldmx+wQujUl31VNlFLp+hRcdbsuNWDP8DZKAsV4lfbVHZfK4HrlHi0dl503R9gLCdyFAW815O6cqDc2HAUYxXyKAVNv6VWNBKz3luuuDYHcOyiDG2T0uLDD+DBI4DvtTvrmRZJInBVjVF/ifQsJm9y2SDDgCvi+mUaR9qNQckQKKC6uL9s4Zxo5Q3bVsF7qVszWvTTm4kTqooWAPz+zWq9uo1hVdEgnykrthqL0HdvAYpI1PsRPmQXP+eCfP4lbzqpEcly7EYvMHtCxaGxLCJfgTXaCxCAPqCfIPrwBIWNWbpWype9rk0FyF1T0DCdib1SsKC6pmxUztDHKTce2gi+BC8jfTQFV4vRuUtcccYdd+oQ7zsfsEEHC4ccT55idfCsDAjQML7tckwSRdtbhBjb2+jmYHvsaiV5TbHqujYpdA==
+[20250814_164525] [INFO] ✅ Step pasado en escenario: WPP Liga Venta Normal Amex
+[20250814_164526] [INFO] 📤 XML Enviado:
+uzgkgtR0JX0rAVgpl5QjByG9PO8Xm9s6nyHRP7OfAh3Z2yWz8+yCEMgdhUnRTnq2XVV9t6xexn5T9s6QkQ3hvjanyEVyd1KRRZP2w8BdIn7Xv0yHckHIkabRYD9pqkFS9Vc2BnXgy8yzqHWeTz8QAqFHWLz5x8W5ppccqxm5g/XYnS2hU8/BM/3ZcjgY163PVEjFAg8NnEKFpqNIdbIxXJIZBdp4cI52oQkR+HoWwb9MDzacgICOJH2SCLs3Adkg3vLDGiFdfhHwr8Lkyy18MODgsPa/GlGJyVCdp7tSWeldmx+wQujUl31VNlFLp+hRcdbsuNWDP8DZKAsV4lfbVHZfK4HrlHi0dl503R9gLCdyFAW815O6cqDc2HAUYxXyKAVNv6VWNBKz3luuuDYHcOyiDG2T0uLDD+DBI4DvtTvrmRZJInBVjVF/ifQsJm9y2SDDgCvi+mUaR9qNQckQKKC6uL9s4Zxo5Q3bVsF7qVszWvTTm4kTqooWAPz+zWq9uo1hVdEgnykrthqL0HdvAYpI1PsRPmQXP+eCfP4lbzqpEcly7EYvMHtCxaGxLCJfgTXaCxCAPqCfIPrwBIWNWbpWype9rk0FyF1T0DCdib1SsKC6pmxUztDHKTce2gi+BC8jfTQFV4vRuUtcccYdd+oQ7zsfsEEHC4ccT55idfCsDAjQML7tckwSRdtbhBjb2+jmYHvsaiV5TbHqujYpdA==
+[20250814_164526] [INFO] ✅ Respuesta del servicio:
+XsNAcKzmOiN+BA6Vkl4gdc47PdK+piksy77tjplpC29j1zuJHyfnRyKYdEKgfHJodI/+gha62+1507PUg2giEUFFXaoE9b43PwBYcshAdtfzarcCSCbE7DPhUbIMKKNU9roy6rb1sI7yapjk9TMIPAsZuRYqDGqcDkyc9Q1239MsxqgtaxJnWEUgq7QHhj0n
+[20250814_164526] [INFO] ✅ Step pasado en escenario: WPP Liga Venta Normal Amex
+[20250814_164526] [INFO] 🔓 Respuesta Descifrada:
+<P_RESPONSE><cd_response>error</cd_response><nb_response>La peticion es invalidas </nb_response><nb_url></nb_url></P_RESPONSE>
+[20250814_164526] [INFO] 🏁 Escenario finalizado
+[20250814_164527] [INFO] 📢 ExtentReports generado y flushed
+[20250814_164528] [INFO] 🌐 Reporte abierto automáticamente: C:\Users\Usuario\Documents\rest-backend-master_base\rest-backend-master_base\target\extent-report\ExtentReport_2025_08_14__16_45_25.html
+[20250814_164936] [INFO] 📂 Carpeta de reportes creada: target/extent-report/
+[20250814_164936] [INFO] 📌 Logo copiado al folder de reportes
+[20250814_164936] [INFO] ✅ ExtentReports listo para uso
+[20250814_164936] [INFO] 🛠️ ExtentReports inicializado en Hooks
+[20250814_164937] [INFO] 🚀 Iniciando escenario: WPP Liga Venta Normal Amex
+[20250814_164937] [INFO] 📝 XML Claro:
+<P>
+  <business>
+    <id_company>209A</id_company>
+    <id_branch>10</id_branch>
+    <user>209AWPWP0</user>
+    <pwd>TEMPORAL90</pwd>
+  </business>
+  <url>
+    <reference>test001</reference>
+    <amount>200</amount>
+    <moneda>MXN</moneda>
+    <canal>W</canal>
+    <fh_vigencia>10/08/2025</fh_vigencia>
+    <mail_cliente>a@a.com</mail_cliente>
+    <datos_adicionales>
+      <data display="false" id="1">
+        <label>PRINCIPAL</label>
+        <value>5543234321</value>
+      </data>
+    </datos_adicionales>
+  </url>
+</P>
+[20250814_164937] [INFO] ✅ Step pasado en escenario: WPP Liga Venta Normal Amex
+[20250814_164937] [INFO] 📦 XML Cifrado:
+zmmnB4FCm7SFekrN+1saQu/sz4dRIUGwvqHDyfs6CXxVquMMJogr5gYwU+UlkAy0zc9MomCPv0oZLp2UPE5eLO/kiitxHEqAKR2DJ/SATI9AFYV08ngnHiVRtKe58njhtNTjM3YEcE0pQrlnneucAHNE4zUBStJg267CJbAkh5IAmijntkWv5Yi5szsBlF8aYv5jZY/H+5Rxt7Kn+SUM3JlQAFJQ05i7Ah82CRAa1ojz1GxgJCibICQ44KmSSIZgeiV3w5lDK7ira1MSHWhJ2YvE0zT0r/WZGd/k78b/GY81yBxhf7obqBVQqkdk3ARuhXEHUWKj6BFu+ULxYiSdxdr+/wow6WwS0aQJtl6N3G8PTqNfC2xU2o8RwWdduHPBK1nNfhmRB5bL9UhXQm0f+SmuvISaeaMOwZXQTVECcsklJg3a2KeRDQoNa7RoxxWwgMnp55ppKcM3Jt77gUeIeb5w6OLUiFhmj1gv2BqkBP9fCE+BI3HzR9j/JhVBqRWJ9Fr7cpV0GA27sLcV3tTL+VV3K6j//tIvSPgIVcBRA9/bXHQh2EblByif32sJweKVoOu0K4ECnhMdcrWaB/J1WrsLuFkMyFef4iSRanhm59dlasOdaUSukzo3BDjjYZUnB8Cp0R6w9MlVaav54Flwf/U8euyxSJ0fPAh9Can263szMIT+hT1ec6dZi2DJVKlkzBmxVAGep627MMSMXYjTaA==
+[20250814_164937] [INFO] ✅ Step pasado en escenario: WPP Liga Venta Normal Amex
+[20250814_164937] [INFO] 📤 XML Enviado:
+zmmnB4FCm7SFekrN+1saQu/sz4dRIUGwvqHDyfs6CXxVquMMJogr5gYwU+UlkAy0zc9MomCPv0oZLp2UPE5eLO/kiitxHEqAKR2DJ/SATI9AFYV08ngnHiVRtKe58njhtNTjM3YEcE0pQrlnneucAHNE4zUBStJg267CJbAkh5IAmijntkWv5Yi5szsBlF8aYv5jZY/H+5Rxt7Kn+SUM3JlQAFJQ05i7Ah82CRAa1ojz1GxgJCibICQ44KmSSIZgeiV3w5lDK7ira1MSHWhJ2YvE0zT0r/WZGd/k78b/GY81yBxhf7obqBVQqkdk3ARuhXEHUWKj6BFu+ULxYiSdxdr+/wow6WwS0aQJtl6N3G8PTqNfC2xU2o8RwWdduHPBK1nNfhmRB5bL9UhXQm0f+SmuvISaeaMOwZXQTVECcsklJg3a2KeRDQoNa7RoxxWwgMnp55ppKcM3Jt77gUeIeb5w6OLUiFhmj1gv2BqkBP9fCE+BI3HzR9j/JhVBqRWJ9Fr7cpV0GA27sLcV3tTL+VV3K6j//tIvSPgIVcBRA9/bXHQh2EblByif32sJweKVoOu0K4ECnhMdcrWaB/J1WrsLuFkMyFef4iSRanhm59dlasOdaUSukzo3BDjjYZUnB8Cp0R6w9MlVaav54Flwf/U8euyxSJ0fPAh9Can263szMIT+hT1ec6dZi2DJVKlkzBmxVAGep627MMSMXYjTaA==
+[20250814_164937] [INFO] ✅ Respuesta del servicio:
+hhtHwJ0UmiR/HG9Ju7tKa9PT2avVNpBfEtjXeBgKhXZRiTTrYpXo6rgPF5+DoxaQ/QathNveYKg1mV5p6T4kYlSalmNlvgwSHKhyOSES2K68XE2J9914ED6J7VXWvs1HebiawjqnuNERKJnDj8abJxrzhdODPI4e7GNJhPUMh+KLEluzu7+XcHMgH5vs9HTh
+[20250814_164937] [INFO] ✅ Step pasado en escenario: WPP Liga Venta Normal Amex
+[20250814_164937] [INFO] 🔓 Respuesta Descifrada:
+<P_RESPONSE><cd_response>error</cd_response><nb_response>La peticion es invalidas </nb_response><nb_url></nb_url></P_RESPONSE>
+[20250814_164938] [INFO] 🏁 Escenario finalizado
+[20250814_164938] [INFO] 📢 ExtentReports generado y flushed
+[20250814_164939] [INFO] 🌐 Reporte abierto automáticamente: C:\Users\Usuario\Documents\rest-backend-master_base\rest-backend-master_base\target\extent-report\ExtentReport_2025_08_14__16_49_36.html

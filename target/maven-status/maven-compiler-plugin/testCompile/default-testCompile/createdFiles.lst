@@ -1,0 +1,8 @@
+runner\RunCucumberTest.class
+steps\PagoCheckinSteps.class
+steps\StepDefinitions.class
+Base\BaseTest.class
+ModelCollection\POST\PagoCheckinModel.class
+Base\BaseTestInstance.class
+steps\Hooks.class
+ModelCollection\POST\ModelRoles.class

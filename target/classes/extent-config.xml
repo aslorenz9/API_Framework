@@ -1,0 +1,21 @@
+<extent-config>
+    <configuration>
+        <theme>DARK</theme>
+        <encoding>UTF-8</encoding>
+        <protocol>HTTPS</protocol>
+
+        <documentTitle>Automation Report</documentTitle>
+
+        <!-- Insertar logo con HTML -->
+        <!--<reportName><![CDATA[<img src='logo.png' height='60'/> Regression Test Report]]></reportName>-->
+        <reportName><![CDATA[
+    <div style='text-align:center;'>
+        <img src='logo.png' height='50'/>
+    </div>
+]]></reportName>
+
+        <timelineEnabled>true</timelineEnabled>
+        <chartVisibilityOnOpen>true</chartVisibilityOnOpen>
+        <timeStampFormat>MMM dd, yyyy HH:mm:ss</timeStampFormat>
+    </configuration>
+</extent-config>

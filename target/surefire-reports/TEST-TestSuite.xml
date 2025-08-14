@@ -1,0 +1,333 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="TestSuite" time="10.862" tests="1" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="17"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="sun.awt.enableExtraMouseButtons" value="true"/>
+    <property name="java.class.path" value="C:\Users\Usuario\Documents\rest-backend-master_base\rest-backend-master_base\target\test-classes;C:\Users\Usuario\Documents\rest-backend-master_base\rest-backend-master_base\target\classes;C:\Users\Usuario\.m2\repository\org\projectlombok\lombok\1.18.30\lombok-1.18.30.jar;C:\Users\Usuario\.m2\repository\org\seleniumhq\selenium\selenium-java\4.14.0\selenium-java-4.14.0.jar;C:\Users\Usuario\.m2\repository\org\seleniumhq\selenium\selenium-api\4.14.0\selenium-api-4.14.0.jar;C:\Users\Usuario\.m2\repository\org\seleniumhq\selenium\selenium-chrome-driver\4.14.0\selenium-chrome-driver-4.14.0.jar;C:\Users\Usuario\.m2\repository\com\google\auto\service\auto-service-annotations\1.1.1\auto-service-annotations-1.1.1.jar;C:\Users\Usuario\.m2\repository\com\google\guava\guava\32.1.2-jre\guava-32.1.2-jre.jar;C:\Users\Usuario\.m2\repository\com\google\guava\failureaccess\1.0.1\failureaccess-1.0.1.jar;C:\Users\Usuario\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar;C:\Users\Usuario\.m2\repository\com\google\code\findbugs\jsr305\3.0.2\jsr305-3.0.2.jar;C:\Users\Usuario\.m2\repository\org\checkerframework\checker-qual\3.33.0\checker-qual-3.33.0.jar;C:\Users\Usuario\.m2\repository\com\google\errorprone\error_prone_annotations\2.18.0\error_prone_annotations-2.18.0.jar;C:\Users\Usuario\.m2\repository\com\google\j2objc\j2objc-annotations\2.8\j2objc-annotations-2.8.jar;C:\Users\Usuario\.m2\repository\org\seleniumhq\selenium\selenium-chromium-driver\4.14.0\selenium-chromium-driver-4.14.0.jar;C:\Users\Usuario\.m2\repository\org\seleniumhq\selenium\selenium-json\4.14.0\selenium-json-4.14.0.jar;C:\Users\Usuario\.m2\repository\org\seleniumhq\selenium\selenium-manager\4.14.0\selenium-manager-4.14.0.jar;C:\Users\Usuario\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v116\4.14.0\selenium-devtools-v116-4.14.0.jar;C:\Users\Usuario\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v117\4.14.0\selenium-devtools-v117-4.14.0.jar;C:\Users\Usuario\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v118\4.14.0\selenium-devtools-v118-4.14.0.jar;C:\Users\Usuario\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v85\4.14.0\selenium-devtools-v85-4.14.0.jar;C:\Users\Usuario\.m2\repository\org\seleniumhq\selenium\selenium-edge-driver\4.14.0\selenium-edge-driver-4.14.0.jar;C:\Users\Usuario\.m2\repository\org\seleniumhq\selenium\selenium-firefox-driver\4.14.0\selenium-firefox-driver-4.14.0.jar;C:\Users\Usuario\.m2\repository\org\seleniumhq\selenium\selenium-http\4.14.0\selenium-http-4.14.0.jar;C:\Users\Usuario\.m2\repository\dev\failsafe\failsafe\3.3.2\failsafe-3.3.2.jar;C:\Users\Usuario\.m2\repository\org\seleniumhq\selenium\selenium-ie-driver\4.14.0\selenium-ie-driver-4.14.0.jar;C:\Users\Usuario\.m2\repository\org\seleniumhq\selenium\selenium-remote-driver\4.14.0\selenium-remote-driver-4.14.0.jar;C:\Users\Usuario\.m2\repository\io\opentelemetry\opentelemetry-api\1.28.0\opentelemetry-api-1.28.0.jar;C:\Users\Usuario\.m2\repository\io\opentelemetry\opentelemetry-context\1.28.0\opentelemetry-context-1.28.0.jar;C:\Users\Usuario\.m2\repository\io\opentelemetry\opentelemetry-exporter-logging\1.28.0\opentelemetry-exporter-logging-1.28.0.jar;C:\Users\Usuario\.m2\repository\io\opentelemetry\opentelemetry-sdk-metrics\1.28.0\opentelemetry-sdk-metrics-1.28.0.jar;C:\Users\Usuario\.m2\repository\io\opentelemetry\opentelemetry-extension-incubator\1.28.0-alpha\opentelemetry-extension-incubator-1.28.0-alpha.jar;C:\Users\Usuario\.m2\repository\io\opentelemetry\opentelemetry-sdk-logs\1.28.0\opentelemetry-sdk-logs-1.28.0.jar;C:\Users\Usuario\.m2\repository\io\opentelemetry\opentelemetry-sdk-common\1.28.0\opentelemetry-sdk-common-1.28.0.jar;C:\Users\Usuario\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure-spi\1.28.0\opentelemetry-sdk-extension-autoconfigure-spi-1.28.0.jar;C:\Users\Usuario\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure\1.28.0\opentelemetry-sdk-extension-autoconfigure-1.28.0.jar;C:\Users\Usuario\.m2\repository\io\opentelemetry\opentelemetry-api-events\1.28.0-alpha\opentelemetry-api-events-1.28.0-alpha.jar;C:\Users\Usuario\.m2\repository\io\opentelemetry\opentelemetry-sdk-trace\1.28.0\opentelemetry-sdk-trace-1.28.0.jar;C:\Users\Usuario\.m2\repository\io\opentelemetry\opentelemetry-sdk\1.28.0\opentelemetry-sdk-1.28.0.jar;C:\Users\Usuario\.m2\repository\io\opentelemetry\opentelemetry-semconv\1.28.0-alpha\opentelemetry-semconv-1.28.0-alpha.jar;C:\Users\Usuario\.m2\repository\net\bytebuddy\byte-buddy\1.14.5\byte-buddy-1.14.5.jar;C:\Users\Usuario\.m2\repository\org\seleniumhq\selenium\selenium-os\4.14.0\selenium-os-4.14.0.jar;C:\Users\Usuario\.m2\repository\org\apache\commons\commons-exec\1.3\commons-exec-1.3.jar;C:\Users\Usuario\.m2\repository\org\seleniumhq\selenium\selenium-safari-driver\4.14.0\selenium-safari-driver-4.14.0.jar;C:\Users\Usuario\.m2\repository\org\seleniumhq\selenium\selenium-support\4.14.0\selenium-support-4.14.0.jar;C:\Users\Usuario\.m2\repository\io\github\bonigarcia\webdrivermanager\5.5.1\webdrivermanager-5.5.1.jar;C:\Users\Usuario\.m2\repository\org\slf4j\slf4j-api\2.0.7\slf4j-api-2.0.7.jar;C:\Users\Usuario\.m2\repository\com\google\code\gson\gson\2.10.1\gson-2.10.1.jar;C:\Users\Usuario\.m2\repository\com\github\docker-java\docker-java\3.3.3\docker-java-3.3.3.jar;C:\Users\Usuario\.m2\repository\com\github\docker-java\docker-java-core\3.3.3\docker-java-core-3.3.3.jar;C:\Users\Usuario\.m2\repository\com\github\docker-java\docker-java-api\3.3.3\docker-java-api-3.3.3.jar;C:\Users\Usuario\.m2\repository\commons-io\commons-io\2.6\commons-io-2.6.jar;C:\Users\Usuario\.m2\repository\org\apache\commons\commons-compress\1.21\commons-compress-1.21.jar;C:\Users\Usuario\.m2\repository\org\bouncycastle\bcpkix-jdk18on\1.75\bcpkix-jdk18on-1.75.jar;C:\Users\Usuario\.m2\repository\org\bouncycastle\bcprov-jdk18on\1.75\bcprov-jdk18on-1.75.jar;C:\Users\Usuario\.m2\repository\org\bouncycastle\bcutil-jdk18on\1.75\bcutil-jdk18on-1.75.jar;C:\Users\Usuario\.m2\repository\org\slf4j\jcl-over-slf4j\1.7.30\jcl-over-slf4j-1.7.30.jar;C:\Users\Usuario\.m2\repository\com\github\docker-java\docker-java-transport-httpclient5\3.3.3\docker-java-transport-httpclient5-3.3.3.jar;C:\Users\Usuario\.m2\repository\com\github\docker-java\docker-java-transport\3.3.3\docker-java-transport-3.3.3.jar;C:\Users\Usuario\.m2\repository\net\java\dev\jna\jna\5.12.1\jna-5.12.1.jar;C:\Users\Usuario\.m2\repository\org\brotli\dec\0.1.2\dec-0.1.2.jar;C:\Users\Usuario\.m2\repository\org\apache\commons\commons-lang3\3.13.0\commons-lang3-3.13.0.jar;C:\Users\Usuario\.m2\repository\org\apache\httpcomponents\client5\httpclient5\5.2.1\httpclient5-5.2.1.jar;C:\Users\Usuario\.m2\repository\org\apache\httpcomponents\core5\httpcore5\5.2\httpcore5-5.2.jar;C:\Users\Usuario\.m2\repository\org\apache\httpcomponents\core5\httpcore5-h2\5.2\httpcore5-h2-5.2.jar;C:\Users\Usuario\.m2\repository\io\cucumber\cucumber-java\7.15.0\cucumber-java-7.15.0.jar;C:\Users\Usuario\.m2\repository\io\cucumber\cucumber-core\7.15.0\cucumber-core-7.15.0.jar;C:\Users\Usuario\.m2\repository\io\cucumber\cucumber-gherkin\7.15.0\cucumber-gherkin-7.15.0.jar;C:\Users\Usuario\.m2\repository\io\cucumber\cucumber-gherkin-messages\7.15.0\cucumber-gherkin-messages-7.15.0.jar;C:\Users\Usuario\.m2\repository\io\cucumber\gherkin\26.2.0\gherkin-26.2.0.jar;C:\Users\Usuario\.m2\repository\io\cucumber\messages\22.0.0\messages-22.0.0.jar;C:\Users\Usuario\.m2\repository\io\cucumber\tag-expressions\6.0.0\tag-expressions-6.0.0.jar;C:\Users\Usuario\.m2\repository\io\cucumber\cucumber-expressions\17.0.1\cucumber-expressions-17.0.1.jar;C:\Users\Usuario\.m2\repository\io\cucumber\datatable\7.15.0\datatable-7.15.0.jar;C:\Users\Usuario\.m2\repository\io\cucumber\cucumber-plugin\7.15.0\cucumber-plugin-7.15.0.jar;C:\Users\Usuario\.m2\repository\io\cucumber\docstring\7.15.0\docstring-7.15.0.jar;C:\Users\Usuario\.m2\repository\io\cucumber\html-formatter\20.4.0\html-formatter-20.4.0.jar;C:\Users\Usuario\.m2\repository\io\cucumber\junit-xml-formatter\0.2.0\junit-xml-formatter-0.2.0.jar;C:\Users\Usuario\.m2\repository\io\cucumber\ci-environment\10.0.0\ci-environment-10.0.0.jar;C:\Users\Usuario\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\Usuario\.m2\repository\io\cucumber\cucumber-testng\7.15.0\cucumber-testng-7.15.0.jar;C:\Users\Usuario\.m2\repository\com\aventstack\extentreports\4.1.7\extentreports-4.1.7.jar;C:\Users\Usuario\.m2\repository\org\freemarker\freemarker\2.3.29\freemarker-2.3.29.jar;C:\Users\Usuario\.m2\repository\org\apache\httpcomponents\httpclient\4.5.2\httpclient-4.5.2.jar;C:\Users\Usuario\.m2\repository\org\apache\httpcomponents\httpcore\4.4.4\httpcore-4.4.4.jar;C:\Users\Usuario\.m2\repository\commons-logging\commons-logging\1.2\commons-logging-1.2.jar;C:\Users\Usuario\.m2\repository\commons-codec\commons-codec\1.9\commons-codec-1.9.jar;C:\Users\Usuario\.m2\repository\org\apache\httpcomponents\httpmime\4.5.2\httpmime-4.5.2.jar;C:\Users\Usuario\.m2\repository\org\mongodb\mongodb-driver\3.12.0\mongodb-driver-3.12.0.jar;C:\Users\Usuario\.m2\repository\org\mongodb\mongodb-driver-core\3.12.0\mongodb-driver-core-3.12.0.jar;C:\Users\Usuario\.m2\repository\org\mongodb\bson\3.12.0\bson-3.12.0.jar;C:\Users\Usuario\.m2\repository\org\slf4j\slf4j-log4j12\1.7.2\slf4j-log4j12-1.7.2.jar;C:\Users\Usuario\.m2\repository\log4j\log4j\1.2.17\log4j-1.2.17.jar;C:\Users\Usuario\.m2\repository\com\github\stephenc\monte\monte-screen-recorder\0.7.7.0\monte-screen-recorder-0.7.7.0.jar;C:\Users\Usuario\.m2\repository\org\testng\testng\7.10.2\testng-7.10.2.jar;C:\Users\Usuario\.m2\repository\com\beust\jcommander\1.82\jcommander-1.82.jar;C:\Users\Usuario\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar;C:\Users\Usuario\.m2\repository\org\json\json\20231013\json-20231013.jar;C:\Users\Usuario\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.13.4.2\jackson-databind-2.13.4.2.jar;C:\Users\Usuario\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.13.4\jackson-annotations-2.13.4.jar;C:\Users\Usuario\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.13.4\jackson-core-2.13.4.jar;C:\Users\Usuario\.m2\repository\com\googlecode\json-simple\json-simple\1.1.1\json-simple-1.1.1.jar;C:\Users\Usuario\.m2\repository\io\rest-assured\rest-assured\4.3.3\rest-assured-4.3.3.jar;C:\Users\Usuario\.m2\repository\org\codehaus\groovy\groovy\3.0.7\groovy-3.0.7.jar;C:\Users\Usuario\.m2\repository\org\codehaus\groovy\groovy-xml\3.0.7\groovy-xml-3.0.7.jar;C:\Users\Usuario\.m2\repository\org\hamcrest\hamcrest\2.1\hamcrest-2.1.jar;C:\Users\Usuario\.m2\repository\org\ccil\cowan\tagsoup\tagsoup\1.2.1\tagsoup-1.2.1.jar;C:\Users\Usuario\.m2\repository\io\rest-assured\json-path\4.3.3\json-path-4.3.3.jar;C:\Users\Usuario\.m2\repository\org\codehaus\groovy\groovy-json\3.0.7\groovy-json-3.0.7.jar;C:\Users\Usuario\.m2\repository\io\rest-assured\rest-assured-common\4.3.3\rest-assured-common-4.3.3.jar;C:\Users\Usuario\.m2\repository\io\rest-assured\xml-path\4.3.3\xml-path-4.3.3.jar;C:\Users\Usuario\.m2\repository\jakarta\xml\bind\jakarta.xml.bind-api\2.3.3\jakarta.xml.bind-api-2.3.3.jar;C:\Users\Usuario\.m2\repository\jakarta\activation\jakarta.activation-api\1.2.2\jakarta.activation-api-1.2.2.jar;C:\Users\Usuario\.m2\repository\com\sun\xml\bind\jaxb-impl\2.3.3\jaxb-impl-2.3.3.jar;C:\Users\Usuario\.m2\repository\junit\junit\4.13.1\junit-4.13.1.jar;C:\Users\Usuario\.m2\repository\org\hamcrest\hamcrest-core\1.3\hamcrest-core-1.3.jar;"/>
+    <property name="java.vm.vendor" value="Oracle Corporation"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://java.oracle.com/"/>
+    <property name="user.timezone" value="America/Mexico_City"/>
+    <property name="os.name" value="Windows 10"/>
+    <property name="java.vm.specification.version" value="17"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="MX"/>
+    <property name="sun.boot.library.path" value="C:\Program Files\Java\jdk-17\bin"/>
+    <property name="sun.java.command" value="C:\Users\Usuario\AppData\Local\Temp\surefire18019901658216899616\surefirebooter-20250814124540019_3.jar C:\Users\Usuario\AppData\Local\Temp\surefire18019901658216899616 2025-08-14T12-45-37_872-jvmRun1 surefire-20250814124540019_1tmp surefire_0-20250814124540019_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="C:\Users\Usuario\Documents\rest-backend-master_base\rest-backend-master_base\target\test-classes;C:\Users\Usuario\Documents\rest-backend-master_base\rest-backend-master_base\target\classes;C:\Users\Usuario\.m2\repository\org\projectlombok\lombok\1.18.30\lombok-1.18.30.jar;C:\Users\Usuario\.m2\repository\org\seleniumhq\selenium\selenium-java\4.14.0\selenium-java-4.14.0.jar;C:\Users\Usuario\.m2\repository\org\seleniumhq\selenium\selenium-api\4.14.0\selenium-api-4.14.0.jar;C:\Users\Usuario\.m2\repository\org\seleniumhq\selenium\selenium-chrome-driver\4.14.0\selenium-chrome-driver-4.14.0.jar;C:\Users\Usuario\.m2\repository\com\google\auto\service\auto-service-annotations\1.1.1\auto-service-annotations-1.1.1.jar;C:\Users\Usuario\.m2\repository\com\google\guava\guava\32.1.2-jre\guava-32.1.2-jre.jar;C:\Users\Usuario\.m2\repository\com\google\guava\failureaccess\1.0.1\failureaccess-1.0.1.jar;C:\Users\Usuario\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar;C:\Users\Usuario\.m2\repository\com\google\code\findbugs\jsr305\3.0.2\jsr305-3.0.2.jar;C:\Users\Usuario\.m2\repository\org\checkerframework\checker-qual\3.33.0\checker-qual-3.33.0.jar;C:\Users\Usuario\.m2\repository\com\google\errorprone\error_prone_annotations\2.18.0\error_prone_annotations-2.18.0.jar;C:\Users\Usuario\.m2\repository\com\google\j2objc\j2objc-annotations\2.8\j2objc-annotations-2.8.jar;C:\Users\Usuario\.m2\repository\org\seleniumhq\selenium\selenium-chromium-driver\4.14.0\selenium-chromium-driver-4.14.0.jar;C:\Users\Usuario\.m2\repository\org\seleniumhq\selenium\selenium-json\4.14.0\selenium-json-4.14.0.jar;C:\Users\Usuario\.m2\repository\org\seleniumhq\selenium\selenium-manager\4.14.0\selenium-manager-4.14.0.jar;C:\Users\Usuario\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v116\4.14.0\selenium-devtools-v116-4.14.0.jar;C:\Users\Usuario\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v117\4.14.0\selenium-devtools-v117-4.14.0.jar;C:\Users\Usuario\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v118\4.14.0\selenium-devtools-v118-4.14.0.jar;C:\Users\Usuario\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v85\4.14.0\selenium-devtools-v85-4.14.0.jar;C:\Users\Usuario\.m2\repository\org\seleniumhq\selenium\selenium-edge-driver\4.14.0\selenium-edge-driver-4.14.0.jar;C:\Users\Usuario\.m2\repository\org\seleniumhq\selenium\selenium-firefox-driver\4.14.0\selenium-firefox-driver-4.14.0.jar;C:\Users\Usuario\.m2\repository\org\seleniumhq\selenium\selenium-http\4.14.0\selenium-http-4.14.0.jar;C:\Users\Usuario\.m2\repository\dev\failsafe\failsafe\3.3.2\failsafe-3.3.2.jar;C:\Users\Usuario\.m2\repository\org\seleniumhq\selenium\selenium-ie-driver\4.14.0\selenium-ie-driver-4.14.0.jar;C:\Users\Usuario\.m2\repository\org\seleniumhq\selenium\selenium-remote-driver\4.14.0\selenium-remote-driver-4.14.0.jar;C:\Users\Usuario\.m2\repository\io\opentelemetry\opentelemetry-api\1.28.0\opentelemetry-api-1.28.0.jar;C:\Users\Usuario\.m2\repository\io\opentelemetry\opentelemetry-context\1.28.0\opentelemetry-context-1.28.0.jar;C:\Users\Usuario\.m2\repository\io\opentelemetry\opentelemetry-exporter-logging\1.28.0\opentelemetry-exporter-logging-1.28.0.jar;C:\Users\Usuario\.m2\repository\io\opentelemetry\opentelemetry-sdk-metrics\1.28.0\opentelemetry-sdk-metrics-1.28.0.jar;C:\Users\Usuario\.m2\repository\io\opentelemetry\opentelemetry-extension-incubator\1.28.0-alpha\opentelemetry-extension-incubator-1.28.0-alpha.jar;C:\Users\Usuario\.m2\repository\io\opentelemetry\opentelemetry-sdk-logs\1.28.0\opentelemetry-sdk-logs-1.28.0.jar;C:\Users\Usuario\.m2\repository\io\opentelemetry\opentelemetry-sdk-common\1.28.0\opentelemetry-sdk-common-1.28.0.jar;C:\Users\Usuario\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure-spi\1.28.0\opentelemetry-sdk-extension-autoconfigure-spi-1.28.0.jar;C:\Users\Usuario\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure\1.28.0\opentelemetry-sdk-extension-autoconfigure-1.28.0.jar;C:\Users\Usuario\.m2\repository\io\opentelemetry\opentelemetry-api-events\1.28.0-alpha\opentelemetry-api-events-1.28.0-alpha.jar;C:\Users\Usuario\.m2\repository\io\opentelemetry\opentelemetry-sdk-trace\1.28.0\opentelemetry-sdk-trace-1.28.0.jar;C:\Users\Usuario\.m2\repository\io\opentelemetry\opentelemetry-sdk\1.28.0\opentelemetry-sdk-1.28.0.jar;C:\Users\Usuario\.m2\repository\io\opentelemetry\opentelemetry-semconv\1.28.0-alpha\opentelemetry-semconv-1.28.0-alpha.jar;C:\Users\Usuario\.m2\repository\net\bytebuddy\byte-buddy\1.14.5\byte-buddy-1.14.5.jar;C:\Users\Usuario\.m2\repository\org\seleniumhq\selenium\selenium-os\4.14.0\selenium-os-4.14.0.jar;C:\Users\Usuario\.m2\repository\org\apache\commons\commons-exec\1.3\commons-exec-1.3.jar;C:\Users\Usuario\.m2\repository\org\seleniumhq\selenium\selenium-safari-driver\4.14.0\selenium-safari-driver-4.14.0.jar;C:\Users\Usuario\.m2\repository\org\seleniumhq\selenium\selenium-support\4.14.0\selenium-support-4.14.0.jar;C:\Users\Usuario\.m2\repository\io\github\bonigarcia\webdrivermanager\5.5.1\webdrivermanager-5.5.1.jar;C:\Users\Usuario\.m2\repository\org\slf4j\slf4j-api\2.0.7\slf4j-api-2.0.7.jar;C:\Users\Usuario\.m2\repository\com\google\code\gson\gson\2.10.1\gson-2.10.1.jar;C:\Users\Usuario\.m2\repository\com\github\docker-java\docker-java\3.3.3\docker-java-3.3.3.jar;C:\Users\Usuario\.m2\repository\com\github\docker-java\docker-java-core\3.3.3\docker-java-core-3.3.3.jar;C:\Users\Usuario\.m2\repository\com\github\docker-java\docker-java-api\3.3.3\docker-java-api-3.3.3.jar;C:\Users\Usuario\.m2\repository\commons-io\commons-io\2.6\commons-io-2.6.jar;C:\Users\Usuario\.m2\repository\org\apache\commons\commons-compress\1.21\commons-compress-1.21.jar;C:\Users\Usuario\.m2\repository\org\bouncycastle\bcpkix-jdk18on\1.75\bcpkix-jdk18on-1.75.jar;C:\Users\Usuario\.m2\repository\org\bouncycastle\bcprov-jdk18on\1.75\bcprov-jdk18on-1.75.jar;C:\Users\Usuario\.m2\repository\org\bouncycastle\bcutil-jdk18on\1.75\bcutil-jdk18on-1.75.jar;C:\Users\Usuario\.m2\repository\org\slf4j\jcl-over-slf4j\1.7.30\jcl-over-slf4j-1.7.30.jar;C:\Users\Usuario\.m2\repository\com\github\docker-java\docker-java-transport-httpclient5\3.3.3\docker-java-transport-httpclient5-3.3.3.jar;C:\Users\Usuario\.m2\repository\com\github\docker-java\docker-java-transport\3.3.3\docker-java-transport-3.3.3.jar;C:\Users\Usuario\.m2\repository\net\java\dev\jna\jna\5.12.1\jna-5.12.1.jar;C:\Users\Usuario\.m2\repository\org\brotli\dec\0.1.2\dec-0.1.2.jar;C:\Users\Usuario\.m2\repository\org\apache\commons\commons-lang3\3.13.0\commons-lang3-3.13.0.jar;C:\Users\Usuario\.m2\repository\org\apache\httpcomponents\client5\httpclient5\5.2.1\httpclient5-5.2.1.jar;C:\Users\Usuario\.m2\repository\org\apache\httpcomponents\core5\httpcore5\5.2\httpcore5-5.2.jar;C:\Users\Usuario\.m2\repository\org\apache\httpcomponents\core5\httpcore5-h2\5.2\httpcore5-h2-5.2.jar;C:\Users\Usuario\.m2\repository\io\cucumber\cucumber-java\7.15.0\cucumber-java-7.15.0.jar;C:\Users\Usuario\.m2\repository\io\cucumber\cucumber-core\7.15.0\cucumber-core-7.15.0.jar;C:\Users\Usuario\.m2\repository\io\cucumber\cucumber-gherkin\7.15.0\cucumber-gherkin-7.15.0.jar;C:\Users\Usuario\.m2\repository\io\cucumber\cucumber-gherkin-messages\7.15.0\cucumber-gherkin-messages-7.15.0.jar;C:\Users\Usuario\.m2\repository\io\cucumber\gherkin\26.2.0\gherkin-26.2.0.jar;C:\Users\Usuario\.m2\repository\io\cucumber\messages\22.0.0\messages-22.0.0.jar;C:\Users\Usuario\.m2\repository\io\cucumber\tag-expressions\6.0.0\tag-expressions-6.0.0.jar;C:\Users\Usuario\.m2\repository\io\cucumber\cucumber-expressions\17.0.1\cucumber-expressions-17.0.1.jar;C:\Users\Usuario\.m2\repository\io\cucumber\datatable\7.15.0\datatable-7.15.0.jar;C:\Users\Usuario\.m2\repository\io\cucumber\cucumber-plugin\7.15.0\cucumber-plugin-7.15.0.jar;C:\Users\Usuario\.m2\repository\io\cucumber\docstring\7.15.0\docstring-7.15.0.jar;C:\Users\Usuario\.m2\repository\io\cucumber\html-formatter\20.4.0\html-formatter-20.4.0.jar;C:\Users\Usuario\.m2\repository\io\cucumber\junit-xml-formatter\0.2.0\junit-xml-formatter-0.2.0.jar;C:\Users\Usuario\.m2\repository\io\cucumber\ci-environment\10.0.0\ci-environment-10.0.0.jar;C:\Users\Usuario\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\Usuario\.m2\repository\io\cucumber\cucumber-testng\7.15.0\cucumber-testng-7.15.0.jar;C:\Users\Usuario\.m2\repository\com\aventstack\extentreports\4.1.7\extentreports-4.1.7.jar;C:\Users\Usuario\.m2\repository\org\freemarker\freemarker\2.3.29\freemarker-2.3.29.jar;C:\Users\Usuario\.m2\repository\org\apache\httpcomponents\httpclient\4.5.2\httpclient-4.5.2.jar;C:\Users\Usuario\.m2\repository\org\apache\httpcomponents\httpcore\4.4.4\httpcore-4.4.4.jar;C:\Users\Usuario\.m2\repository\commons-logging\commons-logging\1.2\commons-logging-1.2.jar;C:\Users\Usuario\.m2\repository\commons-codec\commons-codec\1.9\commons-codec-1.9.jar;C:\Users\Usuario\.m2\repository\org\apache\httpcomponents\httpmime\4.5.2\httpmime-4.5.2.jar;C:\Users\Usuario\.m2\repository\org\mongodb\mongodb-driver\3.12.0\mongodb-driver-3.12.0.jar;C:\Users\Usuario\.m2\repository\org\mongodb\mongodb-driver-core\3.12.0\mongodb-driver-core-3.12.0.jar;C:\Users\Usuario\.m2\repository\org\mongodb\bson\3.12.0\bson-3.12.0.jar;C:\Users\Usuario\.m2\repository\org\slf4j\slf4j-log4j12\1.7.2\slf4j-log4j12-1.7.2.jar;C:\Users\Usuario\.m2\repository\log4j\log4j\1.2.17\log4j-1.2.17.jar;C:\Users\Usuario\.m2\repository\com\github\stephenc\monte\monte-screen-recorder\0.7.7.0\monte-screen-recorder-0.7.7.0.jar;C:\Users\Usuario\.m2\repository\org\testng\testng\7.10.2\testng-7.10.2.jar;C:\Users\Usuario\.m2\repository\com\beust\jcommander\1.82\jcommander-1.82.jar;C:\Users\Usuario\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar;C:\Users\Usuario\.m2\repository\org\json\json\20231013\json-20231013.jar;C:\Users\Usuario\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.13.4.2\jackson-databind-2.13.4.2.jar;C:\Users\Usuario\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.13.4\jackson-annotations-2.13.4.jar;C:\Users\Usuario\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.13.4\jackson-core-2.13.4.jar;C:\Users\Usuario\.m2\repository\com\googlecode\json-simple\json-simple\1.1.1\json-simple-1.1.1.jar;C:\Users\Usuario\.m2\repository\io\rest-assured\rest-assured\4.3.3\rest-assured-4.3.3.jar;C:\Users\Usuario\.m2\repository\org\codehaus\groovy\groovy\3.0.7\groovy-3.0.7.jar;C:\Users\Usuario\.m2\repository\org\codehaus\groovy\groovy-xml\3.0.7\groovy-xml-3.0.7.jar;C:\Users\Usuario\.m2\repository\org\hamcrest\hamcrest\2.1\hamcrest-2.1.jar;C:\Users\Usuario\.m2\repository\org\ccil\cowan\tagsoup\tagsoup\1.2.1\tagsoup-1.2.1.jar;C:\Users\Usuario\.m2\repository\io\rest-assured\json-path\4.3.3\json-path-4.3.3.jar;C:\Users\Usuario\.m2\repository\org\codehaus\groovy\groovy-json\3.0.7\groovy-json-3.0.7.jar;C:\Users\Usuario\.m2\repository\io\rest-assured\rest-assured-common\4.3.3\rest-assured-common-4.3.3.jar;C:\Users\Usuario\.m2\repository\io\rest-assured\xml-path\4.3.3\xml-path-4.3.3.jar;C:\Users\Usuario\.m2\repository\jakarta\xml\bind\jakarta.xml.bind-api\2.3.3\jakarta.xml.bind-api-2.3.3.jar;C:\Users\Usuario\.m2\repository\jakarta\activation\jakarta.activation-api\1.2.2\jakarta.activation-api-1.2.2.jar;C:\Users\Usuario\.m2\repository\com\sun\xml\bind\jaxb-impl\2.3.3\jaxb-impl-2.3.3.jar;C:\Users\Usuario\.m2\repository\junit\junit\4.13.1\junit-4.13.1.jar;C:\Users\Usuario\.m2\repository\org\hamcrest\hamcrest-core\1.3\hamcrest-core-1.3.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\Usuario"/>
+    <property name="user.language" value="es"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2025-07-15"/>
+    <property name="java.home" value="C:\Program Files\Java\jdk-17"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="C:\Users\Usuario\Documents\rest-backend-master_base\rest-backend-master_base"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="C:\Users\Usuario\AppData\Local\Temp\surefire18019901658216899616\surefirebooter-20250814124540019_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="17.0.16+12-LTS-247"/>
+    <property name="user.name" value="Usuario"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="Java(TM) SE Runtime Environment"/>
+    <property name="file.encoding" value="Cp1252"/>
+    <property name="java.vm.name" value="Java HotSpot(TM) 64-Bit Server VM"/>
+    <property name="localRepository" value="C:\Users\Usuario\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://bugreport.java.com/bugreport/"/>
+    <property name="java.io.tmpdir" value="C:\Users\Usuario\AppData\Local\Temp\"/>
+    <property name="java.version" value="17.0.16"/>
+    <property name="user.dir" value="C:\Users\Usuario\Documents\rest-backend-master_base\rest-backend-master_base"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="java.library.path" value="C:\Program Files\Java\jdk-17\bin;C:\Windows\Sun\Java\bin;C:\Windows\system32;C:\Windows;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\nodejs\;C:\Program Files\Git\cmd;C:\Program Files\Java\jdk-17\bin;C:\Program Files\apache-maven-3.9.11\bin\bin;C:\Program Files\Java\jdk-17\bin\bin;C:\Program Files\apache-maven-3.9.11\bin;C:\Users\Usuario\scoop\shims;C:\Users\Usuario\AppData\Local\Programs\Python\Launcher\;C:\Users\Usuario\AppData\Local\Microsoft\WindowsApps;C:\Users\Usuario\AppData\Roaming\npm;C:\Program Files\JetBrains\PyCharm Community Edition 2024.3.5\bin;;C:\Program Files\JetBrains\IntelliJ IDEA Community Edition 2024.3.5\bin;;C:\Users\Usuario\scoop\apps\allure\current\bin;C:\Program Files\apache-maven-3.9.11\bin\bin;;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="java.vendor" value="Oracle Corporation"/>
+    <property name="java.vm.version" value="17.0.16+12-LTS-247"/>
+    <property name="java.specification.maintenance.version" value="1"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="61.0"/>
+  </properties>
+  <testcase name="runScenario[&quot;Enviar XML cifrado exitosamente y obtener respuesta válida&quot;, &quot;Validar envío de XML cifrado con AES&quot;](1)" classname="runner.RunCucumberTest" time="3.801">
+    <system-out><![CDATA[
+Scenario: Enviar XML cifrado exitosamente y obtener respuesta vÃ¡lida        # src/test/java/features/pago_checkin.feature:3
+📝 XML generado en claro:
+<VMCAMEXMCHECKIN>
+<business>
+<id_company>BL7A</id_company>
+<id_branch>0001</id_branch>
+<country>MEX</country>
+<user>BL7AOOMT0</user>
+<pwd>TEMPORAL01</pwd>
+</business>
+<transacction>
+<merchant>271654</merchant>
+<reference>T477R8JKGC</reference>
+<tp_operation>12</tp_operation>
+<creditcard>
+<crypto>0</crypto>
+<type>V/MC</type>
+<name>Juan Diego</name>
+<number>4931730011359559</number>
+<expmonth>12</expmonth>
+<expyear>25</expyear>
+<cvv-csc>569</cvv-csc>
+</creditcard>
+<amount>35437.37</amount>
+<currency>MXN</currency>
+<usrtransacction>USRTRX01</usrtransacction>
+<room>9G8MG5</room>
+<version>AUTOMATIZACION 1.0</version>
+</transacction>
+</VMCAMEXMCHECKIN>
+📝 XML Claro:
+<VMCAMEXMCHECKIN>
+<business>
+<id_company>BL7A</id_company>
+<id_branch>0001</id_branch>
+<country>MEX</country>
+<user>BL7AOOMT0</user>
+<pwd>TEMPORAL01</pwd>
+</business>
+<transacction>
+<merchant>271654</merchant>
+<reference>T477R8JKGC</reference>
+<tp_operation>12</tp_operation>
+<creditcard>
+<crypto>0</crypto>
+<type>V/MC</type>
+<name>Juan Diego</name>
+<number>4931730011359559</number>
+<expmonth>12</expmonth>
+<expyear>25</expyear>
+<cvv-csc>569</cvv-csc>
+</creditcard>
+<amount>35437.37</amount>
+<currency>MXN</currency>
+<usrtransacction>USRTRX01</usrtransacction>
+<room>9G8MG5</room>
+<version>AUTOMATIZACION 1.0</version>
+</transacction>
+</VMCAMEXMCHECKIN>
+  Given tengo los datos de entrada para generar el XML desde el archivo CSV # steps.PagoCheckinSteps.cargarDatosDesdeCSV()
+📦 XML Cifrado:
++5G8IqPQHpPFVmnDNEct29v5krpBD+GKIWBLWQ9qxLWXBEPBQpGPuiFzpnCpyq7PmLbjtsq4C8Toe209yHYxvr1sC6rJAouitX9w3IZNHOAi7AOoeunaF0EtRV2DhKBmV6uRbZT17vlkTzEWFkLYzr/VuRXR865gdZDglR/KHUsjBwxsG1IHeHfBXnPdLeNSBEolQTOU80pxj11GfVmxJa6Gob0+4ZZch2LLR1VNt5cXbpB3ZZWs1+W7512pLpKtbiaDBbJC6BvWCAoSHvoj5pGuZKBCyxoVP6JNtB4mCKSC1gFxnNKUoxMnnybjsC1cjHUWt4yBcYNAwpVtWQsOZYyTz39PYRPO8RyxCkdgvzM/qlPaLC9AdQ3MXfe6KsDK1AryGSpkXFJ0DYTsj8oqO/BaEq3rzuWw1tNnDT4muqlHu6+rqRyGy0+zEEcD2CFq/qU/rpBe6ioWOjGjvplt3riaNXq5p6p5c8fz9oJYaP/HXxMjU7Aeaa5pJhKyC1y+RruKfIYii/rsxivxFst+S6ijeO55RhiM46jG0gV/eOOLczBa1xO+wmKNvoQ1Kowa+gcUCsVipMjJ2U/0baxpuIsJo35oDU+p1pEWFkELBMj0E8aMi+KdTy1rvnU3iFtASrMuOoWdmOV6dMTANjwz86WbhJsltk7zqRMZkd1+Y2oGHptg2YQ9jeIWr8mp6WxF6pGfyTAwFO3+6pqAB/ysRyLBabE1yTwlxW3fupEqzEaRKtqGHlJJIv8+X0Hi7BLUoBkNw/ojGfaaXywXNrABHXwiNm6D0Muif7SvhbotPBctL/f0RD5D5r5SMNJxIe9Z1EIZS22UtM02zf0QW46HIvOssbCDtenE16LrkeccVfB2xdk307f6axa6HNwR7zIk+JkO873xgjliiNiUCPoPSKyu0SRmw8lpn6ZxwJNyQ20=
+  When genero el XML y lo cifro con AES                                     # steps.PagoCheckinSteps.cifrarXML()
+Request method:	POST
+Request URI:	https://qa3.mitec.com.mx/pgs/CheckInXml
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	xml=<pgs><data0>9265660080</data0><data>+5G8IqPQHpPFVmnDNEct29v5krpBD+GKIWBLWQ9qxLWXBEPBQpGPuiFzpnCpyq7PmLbjtsq4C8Toe209yHYxvr1sC6rJAouitX9w3IZNHOAi7AOoeunaF0EtRV2DhKBmV6uRbZT17vlkTzEWFkLYzr/VuRXR865gdZDglR/KHUsjBwxsG1IHeHfBXnPdLeNSBEolQTOU80pxj11GfVmxJa6Gob0+4ZZch2LLR1VNt5cXbpB3ZZWs1+W7512pLpKtbiaDBbJC6BvWCAoSHvoj5pGuZKBCyxoVP6JNtB4mCKSC1gFxnNKUoxMnnybjsC1cjHUWt4yBcYNAwpVtWQsOZYyTz39PYRPO8RyxCkdgvzM/qlPaLC9AdQ3MXfe6KsDK1AryGSpkXFJ0DYTsj8oqO/BaEq3rzuWw1tNnDT4muqlHu6+rqRyGy0+zEEcD2CFq/qU/rpBe6ioWOjGjvplt3riaNXq5p6p5c8fz9oJYaP/HXxMjU7Aeaa5pJhKyC1y+RruKfIYii/rsxivxFst+S6ijeO55RhiM46jG0gV/eOOLczBa1xO+wmKNvoQ1Kowa+gcUCsVipMjJ2U/0baxpuIsJo35oDU+p1pEWFkELBMj0E8aMi+KdTy1rvnU3iFtASrMuOoWdmOV6dMTANjwz86WbhJsltk7zqRMZkd1+Y2oGHptg2YQ9jeIWr8mp6WxF6pGfyTAwFO3+6pqAB/ysRyLBabE1yTwlxW3fupEqzEaRKtqGHlJJIv8+X0Hi7BLUoBkNw/ojGfaaXywXNrABHXwiNm6D0Muif7SvhbotPBctL/f0RD5D5r5SMNJxIe9Z1EIZS22UtM02zf0QW46HIvOssbCDtenE16LrkeccVfB2xdk307f6axa6HNwR7zIk+JkO873xgjliiNiUCPoPSKyu0SRmw8lpn6ZxwJNyQ20=</data></pgs>
+Path params:	<none>
+Headers:		Accept=*/*
+				Content-Type=application/x-www-form-urlencoded; charset=ISO-8859-1
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+HTTP/1.1 200 
+Cache-Control: no-cache
+Expires: Thu, 01 Jan 1970 00:00:00 GMT
+Pragma: No-cache
+Referrer-Policy: strict-origin-when-cross-origin
+Content-Security-Policy: default-src 'self';img-src 'self' img.mit.com.mx trustlogo.comodo.com trustlogo.sectigo.com ssl.e-pago.com.mx *.cloudfront.net www.google-analytics.com www.google.com www.google.com.mx data:;script-src 'self' 'unsafe-inline' 'unsafe-eval' *.newrelic.com *.nr-data.net widget.botlers.io seal.verisign.com trustlogo.comodo.com trustlogo.sectigo.com www.googletagmanager.com img.e-pago.com.mx sdos.mitec.com.mx www.google-analytics.com;font-src 'self' cdnjs.cloudflare.com;style-src 'self' 'unsafe-inline' ssl.e-pago.com.mx widget.botlers.io cdnjs.cloudflare.com;object-src 'none';connect-src 'self' *.nr-data.net oldenterprise.botlers.io stats.g.doubleclick.net;frame-src 'self' mailto: widget.botlers.io dev3.mitec.com.mx ssl2.e-pago.com.mx;
+X-Content-Security-Policy: default-src 'self';img-src 'self' img.mit.com.mx trustlogo.comodo.com trustlogo.sectigo.com ssl.e-pago.com.mx *.cloudfront.net www.google-analytics.com www.google.com www.google.com.mx data:;script-src 'self' 'unsafe-inline' 'unsafe-eval' *.newrelic.com *.nr-data.net widget.botlers.io seal.verisign.com trustlogo.comodo.com trustlogo.sectigo.com www.googletagmanager.com img.e-pago.com.mx sdos.mitec.com.mx www.google-analytics.com;font-src 'self' cdnjs.cloudflare.com;style-src 'self' 'unsafe-inline' ssl.e-pago.com.mx widget.botlers.io cdnjs.cloudflare.com;object-src 'none';connect-src 'self' *.nr-data.net oldenterprise.botlers.io stats.g.doubleclick.net;frame-src 'self' mailto: widget.botlers.io dev3.mitec.com.mx ssl2.e-pago.com.mx;
+Strict-Transport-Security: max-age=2592000;includeSubDomains
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Transfer-Encoding: chunked
+Date: Thu, 14 Aug 2025 18:45:48 GMT
+Keep-Alive: timeout=20
+Connection: keep-alive
+Server: 
+Set-Cookie: JSESSIONID=A8D4E15B0EDC08D3A82BA890A5933A53.MITIL28_T3; path=/pgs; HttpOnly; secure
+Set-Cookie: visid_incap_2849633=Va8LWgkYQCeCIublKZNYwNsunmgAAAAAQUIPAAAAAAB04CA1Ye1LIxPJEwaAMmKs; expires=Fri, 14 Aug 2026 10:52:18 GMT; HttpOnly; path=/; Domain=.mitec.com.mx
+Set-Cookie: incap_ses_1817_2849633=WbVQOU/zCV9Wv0qJ7Uc3GdsunmgAAAAAH21aqDuLtvTN0eCdl566/A==; path=/; Domain=.mitec.com.mx
+X-CDN: Imperva
+X-Iinfo: 58-87577448-87564857 PNNN RT(1755197147203 205) q(0 0 0 -1) r(7 7) U6
+
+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
+  And envÃ­o el XML cifrado al servicio                                      # steps.PagoCheckinSteps.enviarXMLAlServicio()
+📄 Resultado guardado en: target/respuesta_20250814_124547.txt
+🔓 Respuesta Descifrada:
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<CENTEROFPAYMENTS>
+    <reference>T477R8JKGC</reference>
+    <response>approved</response>
+    <foliocpagos>699900923110</foliocpagos>
+    <auth>728199</auth>
+    <cd_response>0C</cd_response>
+    <cd_error/>
+    <nb_error/>
+    <time>12:45:48</time>
+    <date>14/08/2025</date>
+    <nb_company>AUTOMATION</nb_company>
+    <nb_merchant>7620002 vmc multi</nb_merchant>
+    <nb_street>SAN MARCOS 6 INT. null COL. MARIANO ESCOBEDO (LOS FAROLES), EM</nb_street>
+    <cc_type>CREDITO/BANORTE/Visa</cc_type>
+    <tp_operation>CHECKIN</tp_operation>
+    <cc_name>Juan Diego</cc_name>
+    <cc_number>9559</cc_number>
+    <cc_expmonth>12</cc_expmonth>
+    <cc_expyear>25</cc_expyear>
+    <amount>35437.37</amount>
+    <voucher>@cnb Santander 
+@cnn CREDITO 
+@cnn CHECK IN 
+@cnn AUTOMATION 
+@cnn 7620002 vmc multi 
+@lnn SAN MARCOS 6  
+@lnn COL.MARIANO ESCOBEDO (LOS FAROLES),  EM 
+@lnn BL7AOOMT0 
+@br 
+@lnn No.Tarjeta: xxxxxxxxxxxx9559 
+@br 
+@br 
+@lnn CREDITO/BANORTE/Visa 
+@br 
+@lnn IMPORTE       $ 35,437.37 MXN 
+@br 
+@lnn Oper.: 699900923110 
+@lnn Ref.:  T477R8JKGC 
+@cnb Aut.:  728199 
+@lnn Dato Adicional: 9G8MG5   
+@lnn Fecha: 14/08/2025 12:45:48 
+ 
+@br 
+@br 
+@br 
+@br 
+@br 
+@cnn ______________________________ 
+@cnn Juan Diego 
+</voucher>
+    <tokenb5/>
+    <tokenb6/>
+    <voucher_comercio>@cnb BBVA 
+@cnn CHECK IN 
+@br 
+@cnn AUTOMATION 
+@cnn   
+@cnn SAN MARCOS 6  
+@cnn COL. MARIANO ESCOBEDO (LOS FAROLES), EM 
+ 
+@cnn 7620002/  
+ 
+ 
+ 
+@lnn No.Tarjeta: xxxxxxxxxxxx9559 
+ 
+@lnn CREDITO/BANORTE/Visa 
+ 
+@cnb -C-O-M-E-R-C-I-O- 
+@br 
+@lnn APROBADA 
+ 
+ 
+@lnn IMPORTE
+@cnb $ 35,437.37 MXN 
+@cnb Oper.:     699900923110 
+@lnn Ref.:      T477R8JKGC 
+@cnb Aut.:      728199 
+ 
+ 
+ 
+ 
+@lnn Dato Adicional:    9G8MG5  
+@lnn Fecha: 14/08/2025 12:45:48 
+ 
+@br 
+ 
+ 
+@br 
+@br 
+@br 
+@cnn ______________________________ 
+@cnn Juan Diego 
+ 
+@br 
+@cnn  ME OBLIGO EN LOS TERMINOS DADOS
+@cnn  AL REVERSO DE ESTE DOCUMENTO 
+@br 
+ 
+@br 
+ 
+@cnn ver_app 
+@bc 699900923110 
+ 
+ 
+</voucher_comercio>
+    <voucher_cliente>@cnb BBVA 
+@cnn CHECK IN 
+@br 
+@cnn AUTOMATION 
+@cnn   
+@cnn SAN MARCOS 6  
+@cnn COL. MARIANO ESCOBEDO (LOS FAROLES), EM 
+ 
+@cnn 7620002/  
+ 
+ 
+@lnn No.Tarjeta: xxxxxxxxxxxx9559 
+ 
+@lnn CREDITO/BANORTE/Visa 
+ 
+@br 
+@cnb -C-L-I-E-N-T-E- 
+@lnn APROBADA 
+ 
+ 
+@lnn IMPORTE
+@cnb $ 35,437.37 MXN 
+@cnb Oper.:     699900923110 
+@lnn Ref.:      T477R8JKGC 
+@cnb Aut.:      728199 
+ 
+ 
+ 
+ 
+@lnn Dato Adicional:    9G8MG5  
+@lnn Fecha: 14/08/2025 12:45:48 
+ 
+ 
+ 
+@br 
+ 
+@br 
+@cnn  ME OBLIGO EN LOS TERMINOS DADOS
+@cnn  AL REVERSO DE ESTE DOCUMENTO 
+@br 
+ 
+@br 
+ 
+@cnn ver_app 
+@bc 699900923110 
+ 
+</voucher_cliente>
+    <friendly_response>Agregado en QA</friendly_response>
+    <icc_arpc/>
+    <icc_issuer_script/>
+</CENTEROFPAYMENTS>
+
+
+  Then la respuesta descifrada debe ser vÃ¡lida y mostrarse en consola       # steps.PagoCheckinSteps.validarRespuesta()
+]]></system-out>
+    <system-err><![CDATA[SLF4J: No SLF4J providers were found.
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See https://www.slf4j.org/codes.html#noProviders for further details.
+SLF4J: Class path contains SLF4J bindings targeting slf4j-api versions 1.7.x or earlier.
+SLF4J: Ignoring binding found at [jar:file:/C:/Users/Usuario/.m2/repository/org/slf4j/slf4j-log4j12/1.7.2/slf4j-log4j12-1.7.2.jar!/org/slf4j/impl/StaticLoggerBinder.class]
+SLF4J: See https://www.slf4j.org/codes.html#ignoredBindings for an explanation.
+]]></system-err>
+  </testcase>
+</testsuite>

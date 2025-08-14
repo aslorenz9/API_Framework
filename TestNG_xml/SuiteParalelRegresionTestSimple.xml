@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Colección en Paralelo" verbose="1" parallel="tests">
+
+  <!-- Suite ### GET ###-->
+  <test name="CodigoPostal">
+    <parameter name="number-of-times" value="10"/>
+    <classes>
+      <class name= "RequestCollection.POSTRequest.ApisShared.TestSharedPath"/>
+    </classes>
+  </test>
+
+
+  <!-- Suite ### POST ###-->
+  <test name="InicioSesion">
+    <parameter name="number-of-times" value="30"/>
+    <classes>
+      <class name= "RequestCollection.POSTRequest.ApisSesion.TestInicioSesion"/>
+    </classes>
+  </test>
+  <test name="VerificarEmail">
+    <parameter name="number-of-times" value="30"/>
+    <classes>
+      <class name= "RequestCollection.POSTRequest.TestVerificaEmail"/>
+    </classes>
+  </test>
+  <test name="VerificarPhone">
+    <parameter name="number-of-times" value="30"/>
+    <classes>
+      <class name= "RequestCollection.POSTRequest.TestVerificaPhone"/>
+    </classes>
+  </test>
+
+
+</suite> <!-- Suite -->

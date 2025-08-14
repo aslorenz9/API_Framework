@@ -1,0 +1,2 @@
+data0     ,id_company,id_branch,user     ,pwd       ,merchant,reference  ,name      ,number          ,exp_month,exp_year,cvv ,amount     ,currency,type,room       ,email                 ,id_devolucion,id_reautorizacion,idReimpresion,id_cancelacion,idCheckout  
+9265660080,BL7A      ,0001     ,BL7AOOMT0,TEMPORAL01,271654  ,#dt_random#,Juan Diego,4931730011359559,12       ,25      ,569 ,#dt_random#,MXN     ,V/MC,#dt_random#,juan.diaz@mitec.com.mx,xml-cin_069  ,xml-r_001        ,xml-cin_087  ,xml-cin_051   ,xmlc-out_001

@@ -1,0 +1,190 @@
+📝 XML ENVIADO (CLARO):
+<VMCAMEXMCHECKIN>
+<business>
+<id_company>BL7A</id_company>
+<id_branch>0001</id_branch>
+<country>MEX</country>
+<user>BL7AOOMT0</user>
+<pwd>TEMPORAL01</pwd>
+</business>
+<transacction>
+<merchant>271654</merchant>
+<reference>1WIXPKLE7K</reference>
+<tp_operation>12</tp_operation>
+<creditcard>
+<crypto>0</crypto>
+<type>V/MC</type>
+<name>Juan Diego</name>
+<number>4931730011359559</number>
+<expmonth>12</expmonth>
+<expyear>25</expyear>
+<cvv-csc>569</cvv-csc>
+</creditcard>
+<amount>38039.92</amount>
+<currency>MXN</currency>
+<usrtransacction>USRTRX01</usrtransacction>
+<room>D5JCH0</room>
+<version>AUTOMATIZACION 1.0</version>
+</transacction>
+</VMCAMEXMCHECKIN>
+
+🔓 RESPUESTA DESCIFRADA:
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<CENTEROFPAYMENTS>
+    <reference>1WIXPKLE7K</reference>
+    <response>approved</response>
+    <foliocpagos>699900923217</foliocpagos>
+    <auth>932058</auth>
+    <cd_response>0C</cd_response>
+    <cd_error/>
+    <nb_error/>
+    <time>14:22:26</time>
+    <date>14/08/2025</date>
+    <nb_company>AUTOMATION</nb_company>
+    <nb_merchant>7620002 vmc multi</nb_merchant>
+    <nb_street>SAN MARCOS 6 INT. null COL. MARIANO ESCOBEDO (LOS FAROLES), EM</nb_street>
+    <cc_type>CREDITO/BANORTE/Visa</cc_type>
+    <tp_operation>CHECKIN</tp_operation>
+    <cc_name>Juan Diego</cc_name>
+    <cc_number>9559</cc_number>
+    <cc_expmonth>12</cc_expmonth>
+    <cc_expyear>25</cc_expyear>
+    <amount>38039.92</amount>
+    <voucher>@cnb Santander 
+@cnn CREDITO 
+@cnn CHECK IN 
+@cnn AUTOMATION 
+@cnn 7620002 vmc multi 
+@lnn SAN MARCOS 6  
+@lnn COL.MARIANO ESCOBEDO (LOS FAROLES),  EM 
+@lnn BL7AOOMT0 
+@br 
+@lnn No.Tarjeta: xxxxxxxxxxxx9559 
+@br 
+@br 
+@lnn CREDITO/BANORTE/Visa 
+@br 
+@lnn IMPORTE       $ 38,039.92 MXN 
+@br 
+@lnn Oper.: 699900923217 
+@lnn Ref.:  1WIXPKLE7K 
+@cnb Aut.:  932058 
+@lnn Dato Adicional: D5JCH0   
+@lnn Fecha: 14/08/2025 14:22:26 
+ 
+@br 
+@br 
+@br 
+@br 
+@br 
+@cnn ______________________________ 
+@cnn Juan Diego 
+</voucher>
+    <tokenb5/>
+    <tokenb6/>
+    <voucher_comercio>@cnb BBVA 
+@cnn CHECK IN 
+@br 
+@cnn AUTOMATION 
+@cnn   
+@cnn SAN MARCOS 6  
+@cnn COL. MARIANO ESCOBEDO (LOS FAROLES), EM 
+ 
+@cnn 7620002/  
+ 
+ 
+ 
+@lnn No.Tarjeta: xxxxxxxxxxxx9559 
+ 
+@lnn CREDITO/BANORTE/Visa 
+ 
+@cnb -C-O-M-E-R-C-I-O- 
+@br 
+@lnn APROBADA 
+ 
+ 
+@lnn IMPORTE
+@cnb $ 38,039.92 MXN 
+@cnb Oper.:     699900923217 
+@lnn Ref.:      1WIXPKLE7K 
+@cnb Aut.:      932058 
+ 
+ 
+ 
+ 
+@lnn Dato Adicional:    D5JCH0  
+@lnn Fecha: 14/08/2025 14:22:26 
+ 
+@br 
+ 
+ 
+@br 
+@br 
+@br 
+@cnn ______________________________ 
+@cnn Juan Diego 
+ 
+@br 
+@cnn  ME OBLIGO EN LOS TERMINOS DADOS
+@cnn  AL REVERSO DE ESTE DOCUMENTO 
+@br 
+ 
+@br 
+ 
+@cnn ver_app 
+@bc 699900923217 
+ 
+ 
+</voucher_comercio>
+    <voucher_cliente>@cnb BBVA 
+@cnn CHECK IN 
+@br 
+@cnn AUTOMATION 
+@cnn   
+@cnn SAN MARCOS 6  
+@cnn COL. MARIANO ESCOBEDO (LOS FAROLES), EM 
+ 
+@cnn 7620002/  
+ 
+ 
+@lnn No.Tarjeta: xxxxxxxxxxxx9559 
+ 
+@lnn CREDITO/BANORTE/Visa 
+ 
+@br 
+@cnb -C-L-I-E-N-T-E- 
+@lnn APROBADA 
+ 
+ 
+@lnn IMPORTE
+@cnb $ 38,039.92 MXN 
+@cnb Oper.:     699900923217 
+@lnn Ref.:      1WIXPKLE7K 
+@cnb Aut.:      932058 
+ 
+ 
+ 
+ 
+@lnn Dato Adicional:    D5JCH0  
+@lnn Fecha: 14/08/2025 14:22:26 
+ 
+ 
+ 
+@br 
+ 
+@br 
+@cnn  ME OBLIGO EN LOS TERMINOS DADOS
+@cnn  AL REVERSO DE ESTE DOCUMENTO 
+@br 
+ 
+@br 
+ 
+@cnn ver_app 
+@bc 699900923217 
+ 
+</voucher_cliente>
+    <friendly_response>Agregado en QA</friendly_response>
+    <icc_arpc/>
+    <icc_issuer_script/>
+</CENTEROFPAYMENTS>
+
